@@ -1,0 +1,1157 @@
+match_id,innings_no,team,player_name,dismissal,runs,balls,minutes,fours,sixes,strike_rate
+AUS_ENG_2025_TEST27,1,England,Zak Crawley,c Khawaja b Starc,0,6,5,0,0,0.0
+AUS_ENG_2025_TEST27,1,England,Ben Duckett,lbw b Starc,21,20,37,4,0,105.0
+AUS_ENG_2025_TEST27,1,England,Ollie Pope,lbw b Green,46,58,99,4,0,79.31
+AUS_ENG_2025_TEST27,1,England,Joe Root,c Labuschagne b Starc,0,7,10,0,0,0.0
+AUS_ENG_2025_TEST27,1,England,Harry Brook,c †Carey b Doggett,52,61,108,5,1,85.24
+AUS_ENG_2025_TEST27,1,England,Ben Stokes (c),b Starc,6,12,22,0,0,50.0
+AUS_ENG_2025_TEST27,1,England,Jamie Smith †,c Green b Starc,33,22,46,6,0,150.0
+AUS_ENG_2025_TEST27,1,England,Gus Atkinson,c Smith b Starc,1,2,2,0,0,50.0
+AUS_ENG_2025_TEST27,1,England,Brydon Carse,c Labuschagne b Doggett,6,9,7,1,0,66.66
+AUS_ENG_2025_TEST27,1,England,Jofra Archer,not out,0,1,7,0,0,0.0
+AUS_ENG_2025_TEST27,1,England,Mark Wood,c †Carey b Starc,0,1,1,0,0,0.0
+AUS_ENG_2025_TEST27,2,Australia,Jake Weatherald,lbw b Archer,0,2,2,0,0,0.0
+AUS_ENG_2025_TEST27,2,Australia,Marnus Labuschagne,b Archer,9,41,69,1,0,21.95
+AUS_ENG_2025_TEST27,2,Australia,Steven Smith (c),c Brook b Carse,17,49,73,2,0,34.69
+AUS_ENG_2025_TEST27,2,Australia,Usman Khawaja,c †Smith b Carse,2,6,15,0,0,33.33
+AUS_ENG_2025_TEST27,2,Australia,Travis Head,c Carse b Stokes,21,35,65,1,0,60.0
+AUS_ENG_2025_TEST27,2,Australia,Cameron Green,c †Smith b Stokes,24,50,67,2,0,48.0
+AUS_ENG_2025_TEST27,2,Australia,Alex Carey †,c Carse b Stokes,26,26,42,3,0,100.0
+AUS_ENG_2025_TEST27,2,Australia,Mitchell Starc,c Carse b Stokes,12,12,22,0,0,100.0
+AUS_ENG_2025_TEST27,2,Australia,Nathan Lyon,c Duckett b Carse,4,21,44,0,0,19.04
+AUS_ENG_2025_TEST27,2,Australia,Scott Boland,c Brook b Stokes,0,2,3,0,0,0.0
+AUS_ENG_2025_TEST27,2,Australia,Brendan Doggett,not out,7,30,28,0,0,23.33
+AUS_ENG_2025_TEST27,3,England,Zak Crawley,c & b Starc,0,5,3,0,0,0.0
+AUS_ENG_2025_TEST27,3,England,Ben Duckett,c Smith b Boland,28,40,88,3,0,70.0
+AUS_ENG_2025_TEST27,3,England,Ollie Pope,c †Carey b Boland,33,57,94,2,0,57.89
+AUS_ENG_2025_TEST27,3,England,Joe Root,b Starc,8,11,16,1,0,72.72
+AUS_ENG_2025_TEST27,3,England,Harry Brook,c Khawaja b Boland,0,3,1,0,0,0.0
+AUS_ENG_2025_TEST27,3,England,Ben Stokes (c),c Smith b Starc,2,11,29,0,0,18.18
+AUS_ENG_2025_TEST27,3,England,Jamie Smith †,c †Carey b Doggett,15,25,48,1,0,60.0
+AUS_ENG_2025_TEST27,3,England,Gus Atkinson,c Doggett b Boland,37,32,62,2,2,115.62
+AUS_ENG_2025_TEST27,3,England,Brydon Carse,c †Carey b Doggett,20,20,30,1,2,100.0
+AUS_ENG_2025_TEST27,3,England,Jofra Archer,c Smith b Doggett,5,3,1,1,0,166.66
+AUS_ENG_2025_TEST27,3,England,Mark Wood,not out,4,1,4,1,0,400.0
+AUS_ENG_2025_TEST27,4,Australia,Travis Head,c Pope b Carse,123,83,137,16,4,148.19
+AUS_ENG_2025_TEST27,4,Australia,Jake Weatherald,c Duckett b Carse,23,34,56,3,0,67.64
+AUS_ENG_2025_TEST27,4,Australia,Marnus Labuschagne,not out,51,49,88,6,1,104.08
+AUS_ENG_2025_TEST27,4,Australia,Steven Smith (c),not out,2,4,6,0,0,50.0
+AUS_ENG_2025_TEST28,1,England,Zak Crawley,c †Carey b Neser,76,93,140,11,0,81.72
+AUS_ENG_2025_TEST28,1,England,Ben Duckett,c Labuschagne b Starc,0,1,4,0,0,0.0
+AUS_ENG_2025_TEST28,1,England,Ollie Pope,b Starc,0,3,7,0,0,0.0
+AUS_ENG_2025_TEST28,1,England,Joe Root,not out,138,206,387,15,1,66.99
+AUS_ENG_2025_TEST28,1,England,Harry Brook,c Smith b Starc,31,33,62,4,0,93.93
+AUS_ENG_2025_TEST28,1,England,Ben Stokes (c),run out (Inglis),19,49,77,4,0,38.77
+AUS_ENG_2025_TEST28,1,England,Jamie Smith †,b Boland,0,2,3,0,0,0.0
+AUS_ENG_2025_TEST28,1,England,Will Jacks,c Smith b Starc,19,31,46,3,0,61.29
+AUS_ENG_2025_TEST28,1,England,Gus Atkinson,c †Carey b Starc,4,3,11,1,0,133.33
+AUS_ENG_2025_TEST28,1,England,Brydon Carse,c †Carey b Starc,0,2,2,0,0,0.0
+AUS_ENG_2025_TEST28,1,England,Jofra Archer,c Labuschagne b Doggett,38,36,52,2,2,105.55
+AUS_ENG_2025_TEST28,2,Australia,Travis Head,c Atkinson b Carse,33,43,62,3,1,76.74
+AUS_ENG_2025_TEST28,2,Australia,Jake Weatherald,lbw b Archer,72,78,123,12,1,92.3
+AUS_ENG_2025_TEST28,2,Australia,Marnus Labuschagne,c †Smith b Stokes,65,78,120,9,1,83.33
+AUS_ENG_2025_TEST28,2,Australia,Steven Smith (c),c Jacks b Carse,61,85,164,5,2,71.76
+AUS_ENG_2025_TEST28,2,Australia,Cameron Green,b Carse,45,57,100,7,0,78.94
+AUS_ENG_2025_TEST28,2,Australia,Alex Carey †,c †Smith b Atkinson,63,69,129,6,0,91.3
+AUS_ENG_2025_TEST28,2,Australia,Josh Inglis,b Stokes,23,25,38,4,0,92.0
+AUS_ENG_2025_TEST28,2,Australia,Michael Neser,c †Smith b Stokes,16,41,54,1,0,39.02
+AUS_ENG_2025_TEST28,2,Australia,Mitchell Starc,c Stokes b Carse,77,141,156,13,0,54.6
+AUS_ENG_2025_TEST28,2,Australia,Scott Boland,not out,21,72,157,3,0,29.16
+AUS_ENG_2025_TEST28,2,Australia,Brendan Doggett,c Brook b Jacks,13,21,32,1,0,61.9
+AUS_ENG_2025_TEST28,3,England,Zak Crawley,c & b Neser,44,59,101,6,0,74.57
+AUS_ENG_2025_TEST28,3,England,Ben Duckett,b Boland,15,18,36,0,0,83.33
+AUS_ENG_2025_TEST28,3,England,Ollie Pope,c & b Neser,26,32,45,4,0,81.25
+AUS_ENG_2025_TEST28,3,England,Joe Root,c †Carey b Starc,15,36,48,1,0,41.66
+AUS_ENG_2025_TEST28,3,England,Harry Brook,c †Carey b Boland,15,21,45,2,0,71.42
+AUS_ENG_2025_TEST28,3,England,Ben Stokes (c),c †Carey b Neser,50,152,235,4,0,32.89
+AUS_ENG_2025_TEST28,3,England,Jamie Smith †,c †Carey b Starc,4,11,16,1,0,36.36
+AUS_ENG_2025_TEST28,3,England,Will Jacks,c Smith b Neser,41,92,187,2,0,44.56
+AUS_ENG_2025_TEST28,3,England,Gus Atkinson,c Smith b Doggett,3,13,19,0,0,23.07
+AUS_ENG_2025_TEST28,3,England,Brydon Carse,c Smith b Neser,7,10,18,0,0,70.0
+AUS_ENG_2025_TEST28,3,England,Jofra Archer,not out,5,9,13,1,0,55.55
+AUS_ENG_2025_TEST28,4,Australia,Travis Head,b Atkinson,22,22,24,2,1,100.0
+AUS_ENG_2025_TEST28,4,Australia,Jake Weatherald,not out,17,23,48,2,0,73.91
+AUS_ENG_2025_TEST28,4,Australia,Marnus Labuschagne,c †Smith b Atkinson,3,6,9,0,0,50.0
+AUS_ENG_2025_TEST28,4,Australia,Steven Smith (c),not out,23,9,13,2,2,255.55
+AUS_ENG_2025_TEST29,1,Australia,Travis Head,c Crawley b Carse,10,28,45,1,0,35.71
+AUS_ENG_2025_TEST29,1,Australia,Jake Weatherald,c †Smith b Archer,18,27,39,4,0,66.66
+AUS_ENG_2025_TEST29,1,Australia,Marnus Labuschagne,c Carse b Archer,19,40,79,2,0,47.5
+AUS_ENG_2025_TEST29,1,Australia,Usman Khawaja,c Tongue b Jacks,82,126,180,10,0,65.07
+AUS_ENG_2025_TEST29,1,Australia,Cameron Green,c Carse b Archer,0,2,2,0,0,0.0
+AUS_ENG_2025_TEST29,1,Australia,Alex Carey †,c †Smith b Jacks,106,143,242,8,1,74.12
+AUS_ENG_2025_TEST29,1,Australia,Josh Inglis,b Tongue,32,39,56,4,0,82.05
+AUS_ENG_2025_TEST29,1,Australia,Pat Cummins (c),c Pope b Carse,13,19,24,2,0,68.42
+AUS_ENG_2025_TEST29,1,Australia,Mitchell Starc,b Archer,54,75,90,9,0,72.0
+AUS_ENG_2025_TEST29,1,Australia,Nathan Lyon,lbw b Archer,9,35,61,1,0,25.71
+AUS_ENG_2025_TEST29,1,Australia,Scott Boland,not out,14,21,27,3,0,66.66
+AUS_ENG_2025_TEST29,2,England,Zak Crawley,c †Carey b Cummins,9,19,38,0,0,47.36
+AUS_ENG_2025_TEST29,2,England,Ben Duckett,b Lyon,29,30,51,5,0,96.66
+AUS_ENG_2025_TEST29,2,England,Ollie Pope,c Inglis b Lyon,3,10,9,0,0,30.0
+AUS_ENG_2025_TEST29,2,England,Joe Root,c †Carey b Cummins,19,31,34,3,0,61.29
+AUS_ENG_2025_TEST29,2,England,Harry Brook,c †Carey b Green,45,63,130,2,1,71.42
+AUS_ENG_2025_TEST29,2,England,Ben Stokes (c),b Starc,83,198,326,8,0,41.91
+AUS_ENG_2025_TEST29,2,England,Jamie Smith †,c †Carey b Cummins,22,26,48,3,1,84.61
+AUS_ENG_2025_TEST29,2,England,Will Jacks,c †Carey b Boland,6,29,33,1,0,20.68
+AUS_ENG_2025_TEST29,2,England,Brydon Carse,b Boland,0,5,8,0,0,0.0
+AUS_ENG_2025_TEST29,2,England,Jofra Archer,c Labuschagne b Boland,51,105,153,5,1,48.57
+AUS_ENG_2025_TEST29,2,England,Josh Tongue,not out,7,12,17,0,0,58.33
+AUS_ENG_2025_TEST29,3,Australia,Travis Head,c Crawley b Tongue,170,219,326,16,2,77.62
+AUS_ENG_2025_TEST29,3,Australia,Jake Weatherald,lbw b Carse,1,10,7,0,0,10.0
+AUS_ENG_2025_TEST29,3,Australia,Marnus Labuschagne,c Brook b Tongue,13,45,72,1,0,28.88
+AUS_ENG_2025_TEST29,3,Australia,Usman Khawaja,c †Smith b Jacks,40,51,77,4,0,78.43
+AUS_ENG_2025_TEST29,3,Australia,Cameron Green,c Brook b Tongue,7,7,8,1,0,100.0
+AUS_ENG_2025_TEST29,3,Australia,Alex Carey †,c Brook b Stokes,72,128,182,6,0,56.25
+AUS_ENG_2025_TEST29,3,Australia,Josh Inglis,c †Smith b Tongue,10,20,33,0,0,50.0
+AUS_ENG_2025_TEST29,3,Australia,Pat Cummins (c),c Brook b Carse,6,18,28,0,0,33.33
+AUS_ENG_2025_TEST29,3,Australia,Mitchell Starc,not out,7,8,28,1,0,87.5
+AUS_ENG_2025_TEST29,3,Australia,Nathan Lyon,lbw b Carse,0,1,2,0,0,0.0
+AUS_ENG_2025_TEST29,3,Australia,Scott Boland,c & b Archer,1,6,6,0,0,16.66
+AUS_ENG_2025_TEST29,4,England,Zak Crawley,st †Carey b Lyon,85,151,250,8,0,56.29
+AUS_ENG_2025_TEST29,4,England,Ben Duckett,c Labuschagne b Cummins,4,2,5,1,0,200.0
+AUS_ENG_2025_TEST29,4,England,Ollie Pope,c Labuschagne b Cummins,17,29,42,2,0,58.62
+AUS_ENG_2025_TEST29,4,England,Joe Root,c †Carey b Cummins,39,63,89,5,0,61.9
+AUS_ENG_2025_TEST29,4,England,Harry Brook,b Lyon,30,56,82,2,0,53.57
+AUS_ENG_2025_TEST29,4,England,Ben Stokes (c),b Lyon,5,18,20,1,0,27.77
+AUS_ENG_2025_TEST29,4,England,Jamie Smith †,c Cummins b Starc,60,83,114,7,2,72.28
+AUS_ENG_2025_TEST29,4,England,Will Jacks,c Labuschagne b Starc,47,137,173,3,0,34.3
+AUS_ENG_2025_TEST29,4,England,Brydon Carse,not out,39,64,94,4,1,60.93
+AUS_ENG_2025_TEST29,4,England,Jofra Archer,c Weatherald b Starc,3,14,20,0,0,21.42
+AUS_ENG_2025_TEST29,4,England,Josh Tongue,c Labuschagne b Boland,1,3,6,0,0,33.33
+AUS_ENG_2025_TEST30,1,Australia,Travis Head,b Atkinson,12,22,28,2,0,54.54
+AUS_ENG_2025_TEST30,1,Australia,Jake Weatherald,c †Smith b Tongue,10,23,46,1,0,43.47
+AUS_ENG_2025_TEST30,1,Australia,Marnus Labuschagne,c Root b Tongue,6,19,28,0,0,31.57
+AUS_ENG_2025_TEST30,1,Australia,Steven Smith (c),b Tongue,9,31,46,2,0,29.03
+AUS_ENG_2025_TEST30,1,Australia,Usman Khawaja,c †Smith b Atkinson,29,52,78,2,0,55.76
+AUS_ENG_2025_TEST30,1,Australia,Alex Carey †,c Crawley b Stokes,20,35,55,0,0,57.14
+AUS_ENG_2025_TEST30,1,Australia,Cameron Green,run out (Carse),17,34,60,2,0,50.0
+AUS_ENG_2025_TEST30,1,Australia,Michael Neser,b Tongue,35,49,65,7,0,71.42
+AUS_ENG_2025_TEST30,1,Australia,Mitchell Starc,c Stokes b Carse,1,6,12,0,0,16.66
+AUS_ENG_2025_TEST30,1,Australia,Jhye Richardson,not out,0,1,4,0,0,0.0
+AUS_ENG_2025_TEST30,1,Australia,Scott Boland,c Brook b Tongue,0,1,1,0,0,0.0
+AUS_ENG_2025_TEST30,2,England,Zak Crawley,c Smith b Starc,5,14,24,0,0,35.71
+AUS_ENG_2025_TEST30,2,England,Ben Duckett,c Neser b Starc,2,5,12,0,0,40.0
+AUS_ENG_2025_TEST30,2,England,Jacob Bethell,c †Carey b Neser,1,5,5,0,0,20.0
+AUS_ENG_2025_TEST30,2,England,Joe Root,c †Carey b Neser,0,15,21,0,0,0.0
+AUS_ENG_2025_TEST30,2,England,Harry Brook,lbw b Boland,41,34,59,2,2,120.58
+AUS_ENG_2025_TEST30,2,England,Ben Stokes (c),c Smith b Neser,16,38,67,1,0,42.1
+AUS_ENG_2025_TEST30,2,England,Jamie Smith †,b Boland,2,3,7,0,0,66.66
+AUS_ENG_2025_TEST30,2,England,Will Jacks,c †Carey b Boland,5,10,10,0,0,50.0
+AUS_ENG_2025_TEST30,2,England,Gus Atkinson,b Green,28,35,45,3,1,80.0
+AUS_ENG_2025_TEST30,2,England,Brydon Carse,c Boland b Neser,4,12,12,0,0,33.33
+AUS_ENG_2025_TEST30,2,England,Josh Tongue,not out,1,9,27,0,0,11.11
+AUS_ENG_2025_TEST30,3,Australia,Scott Boland,c †Smith b Atkinson,6,17,27,1,0,35.29
+AUS_ENG_2025_TEST30,3,Australia,Travis Head,b Carse,46,67,101,4,0,68.65
+AUS_ENG_2025_TEST30,3,Australia,Jake Weatherald,b Stokes,5,15,21,0,0,33.33
+AUS_ENG_2025_TEST30,3,Australia,Marnus Labuschagne,c Root b Tongue,8,18,30,1,0,44.44
+AUS_ENG_2025_TEST30,3,Australia,Steven Smith (c),not out,24,39,89,1,0,61.53
+AUS_ENG_2025_TEST30,3,Australia,Usman Khawaja,c sub (OJ Pope) b Tongue,0,2,2,0,0,0.0
+AUS_ENG_2025_TEST30,3,Australia,Alex Carey †,c Brook b Carse,4,6,6,1,0,66.66
+AUS_ENG_2025_TEST30,3,Australia,Cameron Green,c Brook b Stokes,19,29,38,3,0,65.51
+AUS_ENG_2025_TEST30,3,Australia,Michael Neser,c & b Carse,0,5,5,0,0,0.0
+AUS_ENG_2025_TEST30,3,Australia,Mitchell Starc,c Root b Carse,0,2,2,0,0,0.0
+AUS_ENG_2025_TEST30,3,Australia,Jhye Richardson,c Crawley b Stokes,7,10,12,1,0,70.0
+AUS_ENG_2025_TEST30,4,England,Zak Crawley,lbw b Boland,37,48,95,3,1,77.08
+AUS_ENG_2025_TEST30,4,England,Ben Duckett,b Starc,34,26,35,4,1,130.76
+AUS_ENG_2025_TEST30,4,England,Brydon Carse,c Green b Richardson,6,8,14,0,0,75.0
+AUS_ENG_2025_TEST30,4,England,Jacob Bethell,c Khawaja b Boland,40,46,75,5,0,86.95
+AUS_ENG_2025_TEST30,4,England,Joe Root,lbw b Richardson,15,38,49,0,0,39.47
+AUS_ENG_2025_TEST30,4,England,Harry Brook,not out,18,22,43,3,0,81.81
+AUS_ENG_2025_TEST30,4,England,Ben Stokes (c),c †Carey b Starc,2,9,14,0,0,22.22
+AUS_ENG_2025_TEST30,4,England,Jamie Smith †,not out,3,2,6,0,0,150.0
+ENG_IND_2025_TEST10,1,India,Yashasvi Jaiswal,b Stokes,101,159,239,16,1,63.52
+ENG_IND_2025_TEST10,1,India,KL Rahul,c Root b Carse,42,78,109,8,0,53.84
+ENG_IND_2025_TEST10,1,India,Sai Sudharsan,c †Smith b Stokes,0,4,4,0,0,0.0
+ENG_IND_2025_TEST10,1,India,Shubman Gill (c),c Tongue b Shoaib Bashir,147,227,348,19,1,64.75
+ENG_IND_2025_TEST10,1,India,Rishabh Pant †,lbw b Tongue,134,178,251,12,6,75.28
+ENG_IND_2025_TEST10,1,India,Karun Nair,c Pope b Stokes,0,4,13,0,0,0.0
+ENG_IND_2025_TEST10,1,India,Ravindra Jadeja,b Tongue,11,15,35,2,0,73.33
+ENG_IND_2025_TEST10,1,India,Shardul Thakur,c †Smith b Stokes,1,8,5,0,0,12.5
+ENG_IND_2025_TEST10,1,India,Jasprit Bumrah,c Brook b Tongue,0,5,7,0,0,0.0
+ENG_IND_2025_TEST10,1,India,Mohammed Siraj,not out,3,7,13,0,0,42.85
+ENG_IND_2025_TEST10,1,India,Prasidh Krishna,b Tongue,1,3,3,0,0,33.33
+ENG_IND_2025_TEST10,2,England,Zak Crawley,c Nair b Bumrah,4,6,4,1,0,66.66
+ENG_IND_2025_TEST10,2,England,Ben Duckett,b Bumrah,62,94,129,9,0,65.95
+ENG_IND_2025_TEST10,2,England,Ollie Pope,c †Pant b Prasidh Krishna,106,137,235,14,0,77.37
+ENG_IND_2025_TEST10,2,England,Joe Root,c Nair b Bumrah,28,58,86,2,0,48.27
+ENG_IND_2025_TEST10,2,England,Harry Brook,c Thakur b Prasidh Krishna,99,112,184,11,2,88.39
+ENG_IND_2025_TEST10,2,England,Ben Stokes (c),c †Pant b Mohammed Siraj,20,52,58,3,0,38.46
+ENG_IND_2025_TEST10,2,England,Jamie Smith †,c Sai Sudharsan b Prasidh Krishna,40,52,59,5,1,76.92
+ENG_IND_2025_TEST10,2,England,Chris Woakes,b Bumrah,38,55,98,3,2,69.09
+ENG_IND_2025_TEST10,2,England,Brydon Carse,b Mohammed Siraj,22,23,36,4,0,95.65
+ENG_IND_2025_TEST10,2,England,Josh Tongue,b Bumrah,11,18,27,2,0,61.11
+ENG_IND_2025_TEST10,2,England,Shoaib Bashir,not out,1,4,7,0,0,25.0
+ENG_IND_2025_TEST10,3,India,Yashasvi Jaiswal,c †Smith b Carse,4,11,15,1,0,36.36
+ENG_IND_2025_TEST10,3,India,KL Rahul,b Carse,137,247,381,18,0,55.46
+ENG_IND_2025_TEST10,3,India,Sai Sudharsan,c Crawley b Stokes,30,48,79,4,0,62.5
+ENG_IND_2025_TEST10,3,India,Shubman Gill (c),b Carse,8,16,16,1,0,50.0
+ENG_IND_2025_TEST10,3,India,Rishabh Pant †,c Crawley b Shoaib Bashir,118,140,208,15,3,84.28
+ENG_IND_2025_TEST10,3,India,Karun Nair,c & b Woakes,20,54,64,3,0,37.03
+ENG_IND_2025_TEST10,3,India,Ravindra Jadeja,not out,25,40,61,2,1,62.5
+ENG_IND_2025_TEST10,3,India,Shardul Thakur,c Root b Tongue,4,12,19,0,0,33.33
+ENG_IND_2025_TEST10,3,India,Mohammed Siraj,c †Smith b Tongue,0,1,1,0,0,0.0
+ENG_IND_2025_TEST10,3,India,Jasprit Bumrah,b Tongue,0,2,1,0,0,0.0
+ENG_IND_2025_TEST10,3,India,Prasidh Krishna,c Tongue b Shoaib Bashir,0,11,27,0,0,0.0
+ENG_IND_2025_TEST10,4,England,Zak Crawley,c Rahul b Prasidh Krishna,65,126,199,7,0,51.58
+ENG_IND_2025_TEST10,4,England,Ben Duckett,c sub (K Nitish Kumar Reddy) b Thakur,149,170,255,21,1,87.64
+ENG_IND_2025_TEST10,4,England,Ollie Pope,b Prasidh Krishna,8,8,9,2,0,100.0
+ENG_IND_2025_TEST10,4,England,Joe Root,not out,53,84,155,6,0,63.09
+ENG_IND_2025_TEST10,4,England,Harry Brook,c †Pant b Thakur,0,1,1,0,0,0.0
+ENG_IND_2025_TEST10,4,England,Ben Stokes (c),c Shubman Gill b Jadeja,33,51,53,4,0,64.7
+ENG_IND_2025_TEST10,4,England,Jamie Smith †,not out,44,55,54,4,2,80.0
+ENG_IND_2025_TEST11,1,India,Yashasvi Jaiswal,c †Smith b Stokes,87,107,200,13,0,81.3
+ENG_IND_2025_TEST11,1,India,KL Rahul,b Woakes,2,26,38,0,0,7.69
+ENG_IND_2025_TEST11,1,India,Karun Nair,c Brook b Carse,31,50,73,5,0,62.0
+ENG_IND_2025_TEST11,1,India,Shubman Gill (c),c Pope b Tongue,269,387,509,30,3,69.5
+ENG_IND_2025_TEST11,1,India,Rishabh Pant †,c Crawley b Shoaib Bashir,25,42,63,1,1,59.52
+ENG_IND_2025_TEST11,1,India,Nitish Kumar Reddy,b Woakes,1,6,6,0,0,16.66
+ENG_IND_2025_TEST11,1,India,Ravindra Jadeja,c †Smith b Tongue,89,137,208,10,1,64.96
+ENG_IND_2025_TEST11,1,India,Washington Sundar,b Root,42,103,117,3,1,40.77
+ENG_IND_2025_TEST11,1,India,Akash Deep,c Duckett b Shoaib Bashir,6,13,22,1,0,46.15
+ENG_IND_2025_TEST11,1,India,Mohammed Siraj,st †Smith b Shoaib Bashir,8,23,26,1,0,34.78
+ENG_IND_2025_TEST11,1,India,Prasidh Krishna,not out,5,20,23,0,0,25.0
+ENG_IND_2025_TEST11,2,England,Zak Crawley,c Nair b Mohammed Siraj,19,30,36,3,0,63.33
+ENG_IND_2025_TEST11,2,England,Ben Duckett,c Shubman Gill b Akash Deep,0,5,14,0,0,0.0
+ENG_IND_2025_TEST11,2,England,Ollie Pope,c Rahul b Akash Deep,0,1,1,0,0,0.0
+ENG_IND_2025_TEST11,2,England,Joe Root,c †Pant b Mohammed Siraj,22,46,92,2,0,47.82
+ENG_IND_2025_TEST11,2,England,Harry Brook,b Akash Deep,158,234,323,17,1,67.52
+ENG_IND_2025_TEST11,2,England,Ben Stokes (c),c †Pant b Mohammed Siraj,0,1,1,0,0,0.0
+ENG_IND_2025_TEST11,2,England,Jamie Smith †,not out,184,207,295,21,4,88.88
+ENG_IND_2025_TEST11,2,England,Chris Woakes,c Nair b Akash Deep,5,17,20,1,0,29.41
+ENG_IND_2025_TEST11,2,England,Brydon Carse,lbw b Mohammed Siraj,0,4,5,0,0,0.0
+ENG_IND_2025_TEST11,2,England,Josh Tongue,lbw b Mohammed Siraj,0,2,8,0,0,0.0
+ENG_IND_2025_TEST11,2,England,Shoaib Bashir,b Mohammed Siraj,0,2,6,0,0,0.0
+ENG_IND_2025_TEST11,3,India,Yashasvi Jaiswal,lbw b Tongue,28,22,36,6,0,127.27
+ENG_IND_2025_TEST11,3,India,KL Rahul,b Tongue,55,84,140,10,0,65.47
+ENG_IND_2025_TEST11,3,India,Karun Nair,c †Smith b Carse,26,46,59,5,0,56.52
+ENG_IND_2025_TEST11,3,India,Shubman Gill (c),c & b Shoaib Bashir,161,162,243,13,8,99.38
+ENG_IND_2025_TEST11,3,India,Rishabh Pant †,c Duckett b Shoaib Bashir,65,58,74,8,3,112.06
+ENG_IND_2025_TEST11,3,India,Ravindra Jadeja,not out,69,118,135,5,1,58.47
+ENG_IND_2025_TEST11,3,India,Nitish Kumar Reddy,c Crawley b Root,1,2,2,0,0,50.0
+ENG_IND_2025_TEST11,3,India,Washington Sundar,not out,12,7,6,1,1,171.42
+ENG_IND_2025_TEST11,4,England,Ben Duckett,b Akash Deep,25,15,8,5,0,166.66
+ENG_IND_2025_TEST11,4,England,Zak Crawley,c sub (B Sai Sudharsan) b Mohammed Siraj,0,7,25,0,0,0.0
+ENG_IND_2025_TEST11,4,England,Ollie Pope,b Akash Deep,24,50,87,3,0,48.0
+ENG_IND_2025_TEST11,4,England,Joe Root,b Akash Deep,6,16,29,1,0,37.5
+ENG_IND_2025_TEST11,4,England,Harry Brook,lbw b Akash Deep,23,31,49,3,0,74.19
+ENG_IND_2025_TEST11,4,England,Ben Stokes (c),lbw b Washington Sundar,33,73,94,6,0,45.2
+ENG_IND_2025_TEST11,4,England,Jamie Smith †,c Washington Sundar b Akash Deep,88,99,145,9,4,88.88
+ENG_IND_2025_TEST11,4,England,Chris Woakes,c Mohammed Siraj b Prasidh Krishna,7,32,43,1,0,21.87
+ENG_IND_2025_TEST11,4,England,Brydon Carse,c Shubman Gill b Akash Deep,38,48,69,5,1,79.16
+ENG_IND_2025_TEST11,4,England,Josh Tongue,c Mohammed Siraj b Jadeja,2,29,29,0,0,6.89
+ENG_IND_2025_TEST11,4,England,Shoaib Bashir,not out,12,12,30,1,1,100.0
+ENG_IND_2025_TEST12,1,England,Zak Crawley,c †Pant b Nitish Kumar Reddy,18,43,67,4,0,41.86
+ENG_IND_2025_TEST12,1,England,Ben Duckett,c †Pant b Nitish Kumar Reddy,23,40,64,3,0,57.5
+ENG_IND_2025_TEST12,1,England,Ollie Pope,c sub (†DC Jurel) b Jadeja,44,104,169,4,0,42.3
+ENG_IND_2025_TEST12,1,England,Joe Root,b Bumrah,104,199,331,10,0,52.26
+ENG_IND_2025_TEST12,1,England,Harry Brook,b Bumrah,11,20,20,2,0,55.0
+ENG_IND_2025_TEST12,1,England,Ben Stokes (c),b Bumrah,44,110,128,4,0,40.0
+ENG_IND_2025_TEST12,1,England,Jamie Smith †,c sub (†DC Jurel) b Mohammed Siraj,51,56,106,6,0,91.07
+ENG_IND_2025_TEST12,1,England,Chris Woakes,c sub (†DC Jurel) b Bumrah,0,1,2,0,0,0.0
+ENG_IND_2025_TEST12,1,England,Brydon Carse,b Mohammed Siraj,56,83,128,6,1,67.46
+ENG_IND_2025_TEST12,1,England,Jofra Archer,b Bumrah,4,11,14,1,0,36.36
+ENG_IND_2025_TEST12,1,England,Shoaib Bashir,not out,1,10,15,0,0,10.0
+ENG_IND_2025_TEST12,2,India,Yashasvi Jaiswal,c Brook b Archer,13,8,7,3,0,162.5
+ENG_IND_2025_TEST12,2,India,KL Rahul,c Brook b Shoaib Bashir,100,177,331,13,0,56.49
+ENG_IND_2025_TEST12,2,India,Karun Nair,c Root b Stokes,40,62,90,4,0,64.51
+ENG_IND_2025_TEST12,2,India,Shubman Gill (c),c †Smith b Woakes,16,44,59,2,0,36.36
+ENG_IND_2025_TEST12,2,India,Rishabh Pant †,run out (Stokes),74,112,158,8,2,66.07
+ENG_IND_2025_TEST12,2,India,Ravindra Jadeja,c †Smith b Woakes,72,131,207,8,1,54.96
+ENG_IND_2025_TEST12,2,India,Nitish Kumar Reddy,c †Smith b Stokes,30,91,119,4,0,32.96
+ENG_IND_2025_TEST12,2,India,Washington Sundar,c Brook b Archer,23,76,111,1,1,30.26
+ENG_IND_2025_TEST12,2,India,Akash Deep,c Brook b Carse,7,10,16,0,1,70.0
+ENG_IND_2025_TEST12,2,India,Jasprit Bumrah,c †Smith b Woakes,0,8,11,0,0,0.0
+ENG_IND_2025_TEST12,2,India,Mohammed Siraj,not out,0,2,3,0,0,0.0
+ENG_IND_2025_TEST12,3,England,Zak Crawley,c Jaiswal b Nitish Kumar Reddy,22,49,76,3,0,44.89
+ENG_IND_2025_TEST12,3,England,Ben Duckett,c Bumrah b Mohammed Siraj,12,12,31,1,0,100.0
+ENG_IND_2025_TEST12,3,England,Ollie Pope,lbw b Mohammed Siraj,4,17,30,1,0,23.52
+ENG_IND_2025_TEST12,3,England,Joe Root,b Washington Sundar,40,96,140,1,0,41.66
+ENG_IND_2025_TEST12,3,England,Harry Brook,b Akash Deep,23,19,31,4,1,121.05
+ENG_IND_2025_TEST12,3,England,Ben Stokes (c),b Washington Sundar,33,96,137,3,0,34.37
+ENG_IND_2025_TEST12,3,England,Jamie Smith †,b Washington Sundar,8,14,12,0,0,57.14
+ENG_IND_2025_TEST12,3,England,Chris Woakes,b Bumrah,10,33,45,1,0,30.3
+ENG_IND_2025_TEST12,3,England,Brydon Carse,b Bumrah,1,4,2,0,0,25.0
+ENG_IND_2025_TEST12,3,England,Jofra Archer,not out,5,25,31,1,0,20.0
+ENG_IND_2025_TEST12,3,England,Shoaib Bashir,b Washington Sundar,2,9,18,0,0,22.22
+ENG_IND_2025_TEST12,4,India,Yashasvi Jaiswal,c †Smith b Archer,0,7,8,0,0,0.0
+ENG_IND_2025_TEST12,4,India,KL Rahul,lbw b Stokes,39,58,122,6,0,67.24
+ENG_IND_2025_TEST12,4,India,Karun Nair,lbw b Carse,14,33,48,1,0,42.42
+ENG_IND_2025_TEST12,4,India,Shubman Gill (c),lbw b Carse,6,9,12,1,0,66.66
+ENG_IND_2025_TEST12,4,India,Akash Deep,b Stokes,1,11,15,0,0,9.09
+ENG_IND_2025_TEST12,4,India,Rishabh Pant †,b Archer,9,12,15,2,0,75.0
+ENG_IND_2025_TEST12,4,India,Ravindra Jadeja,not out,61,181,266,4,1,33.7
+ENG_IND_2025_TEST12,4,India,Washington Sundar,c & b Archer,0,4,4,0,0,0.0
+ENG_IND_2025_TEST12,4,India,Nitish Kumar Reddy,c †Smith b Woakes,13,53,72,1,0,24.52
+ENG_IND_2025_TEST12,4,India,Jasprit Bumrah,c sub (SJ Cook) b Stokes,5,54,104,1,0,9.25
+ENG_IND_2025_TEST12,4,India,Mohammed Siraj,b Shoaib Bashir,4,30,64,0,0,13.33
+ENG_IND_2025_TEST13,1,India,Yashasvi Jaiswal,c Brook b Dawson,58,107,187,10,1,54.2
+ENG_IND_2025_TEST13,1,India,KL Rahul,c Crawley b Woakes,46,98,139,4,0,46.93
+ENG_IND_2025_TEST13,1,India,Sai Sudharsan,c Carse b Stokes,61,151,196,7,0,40.39
+ENG_IND_2025_TEST13,1,India,Shubman Gill (c),lbw b Stokes,12,23,36,1,0,52.17
+ENG_IND_2025_TEST13,1,India,Rishabh Pant †,b Archer,54,75,154,3,2,72.0
+ENG_IND_2025_TEST13,1,India,Ravindra Jadeja,c Brook b Archer,20,40,68,3,0,50.0
+ENG_IND_2025_TEST13,1,India,Shardul Thakur,c Duckett b Stokes,41,88,124,5,0,46.59
+ENG_IND_2025_TEST13,1,India,Washington Sundar,c Woakes b Stokes,27,90,118,2,0,30.0
+ENG_IND_2025_TEST13,1,India,Anshul Kamboj,c †Smith b Stokes,0,3,2,0,0,0.0
+ENG_IND_2025_TEST13,1,India,Jasprit Bumrah,c †Smith b Archer,4,7,21,1,0,57.14
+ENG_IND_2025_TEST13,1,India,Mohammed Siraj,not out,5,7,7,1,0,71.42
+ENG_IND_2025_TEST13,2,England,Zak Crawley,c Rahul b Jadeja,84,113,176,13,1,74.33
+ENG_IND_2025_TEST13,2,England,Ben Duckett,c sub (†DC Jurel) b Kamboj,94,100,204,13,0,94.0
+ENG_IND_2025_TEST13,2,England,Ollie Pope,c Rahul b Washington Sundar,71,128,190,7,0,55.46
+ENG_IND_2025_TEST13,2,England,Joe Root,st sub (†DC Jurel) b Jadeja,150,248,349,14,0,60.48
+ENG_IND_2025_TEST13,2,England,Harry Brook,st sub (†DC Jurel) b Washington Sundar,3,12,11,0,0,25.0
+ENG_IND_2025_TEST13,2,England,Ben Stokes (c),c Sai Sudharsan b Jadeja,141,198,329,11,3,71.21
+ENG_IND_2025_TEST13,2,England,Jamie Smith †,c sub (†DC Jurel) b Bumrah,9,19,27,1,0,47.36
+ENG_IND_2025_TEST13,2,England,Liam Dawson,b Bumrah,26,65,91,3,0,40.0
+ENG_IND_2025_TEST13,2,England,Chris Woakes,b Mohammed Siraj,4,17,23,0,0,23.52
+ENG_IND_2025_TEST13,2,England,Brydon Carse,c Mohammed Siraj b Jadeja,47,54,69,3,2,87.03
+ENG_IND_2025_TEST13,2,England,Jofra Archer,not out,2,3,7,0,0,66.66
+ENG_IND_2025_TEST13,3,India,Yashasvi Jaiswal,c Root b Woakes,0,4,1,0,0,0.0
+ENG_IND_2025_TEST13,3,India,KL Rahul,lbw b Stokes,90,230,300,8,0,39.13
+ENG_IND_2025_TEST13,3,India,Sai Sudharsan,c Brook b Woakes,0,1,1,0,0,0.0
+ENG_IND_2025_TEST13,3,India,Shubman Gill (c),c †Smith b Archer,103,238,379,12,0,43.27
+ENG_IND_2025_TEST13,3,India,Washington Sundar,not out,101,206,298,9,1,49.02
+ENG_IND_2025_TEST13,3,India,Ravindra Jadeja,not out,107,185,218,13,1,57.83
+ENG_IND_2025_TEST14,1,India,Yashasvi Jaiswal,lbw b Atkinson,2,9,16,0,0,22.22
+ENG_IND_2025_TEST14,1,India,KL Rahul,b Woakes,14,40,71,1,0,35.0
+ENG_IND_2025_TEST14,1,India,Sai Sudharsan,c †Smith b Tongue,38,108,148,6,0,35.18
+ENG_IND_2025_TEST14,1,India,Shubman Gill (c),run out (Atkinson),21,35,55,4,0,60.0
+ENG_IND_2025_TEST14,1,India,Karun Nair,lbw b Tongue,57,109,179,8,0,52.29
+ENG_IND_2025_TEST14,1,India,Ravindra Jadeja,c †Smith b Tongue,9,13,18,1,0,69.23
+ENG_IND_2025_TEST14,1,India,Dhruv Jurel †,c Brook b Atkinson,19,40,44,2,0,47.5
+ENG_IND_2025_TEST14,1,India,Washington Sundar,c Overton b Atkinson,26,55,82,3,0,47.27
+ENG_IND_2025_TEST14,1,India,Akash Deep,not out,0,7,14,0,0,0.0
+ENG_IND_2025_TEST14,1,India,Mohammed Siraj,b Atkinson,0,4,6,0,0,0.0
+ENG_IND_2025_TEST14,1,India,Prasidh Krishna,c †Smith b Atkinson,0,2,1,0,0,0.0
+ENG_IND_2025_TEST14,2,England,Zak Crawley,c Jadeja b Prasidh Krishna,64,57,103,14,0,112.28
+ENG_IND_2025_TEST14,2,England,Ben Duckett,c †Jurel b Akash Deep,43,38,66,5,2,113.15
+ENG_IND_2025_TEST14,2,England,Ollie Pope (c),lbw b Mohammed Siraj,22,44,54,4,0,50.0
+ENG_IND_2025_TEST14,2,England,Joe Root,lbw b Mohammed Siraj,29,45,59,6,0,64.44
+ENG_IND_2025_TEST14,2,England,Harry Brook,b Mohammed Siraj,53,64,128,5,1,82.81
+ENG_IND_2025_TEST14,2,England,Jacob Bethell,lbw b Mohammed Siraj,6,14,18,1,0,42.85
+ENG_IND_2025_TEST14,2,England,Jamie Smith †,c Rahul b Prasidh Krishna,8,22,21,1,0,36.36
+ENG_IND_2025_TEST14,2,England,Jamie Overton,lbw b Prasidh Krishna,0,4,4,0,0,0.0
+ENG_IND_2025_TEST14,2,England,Gus Atkinson,c Akash Deep b Prasidh Krishna,11,16,18,2,0,68.75
+ENG_IND_2025_TEST14,2,England,Josh Tongue,not out,0,7,21,0,0,0.0
+ENG_IND_2025_TEST14,3,India,Yashasvi Jaiswal,c Overton b Tongue,118,164,296,14,2,71.95
+ENG_IND_2025_TEST14,3,India,KL Rahul,c Root b Tongue,7,28,44,1,0,25.0
+ENG_IND_2025_TEST14,3,India,Sai Sudharsan,lbw b Atkinson,11,29,32,1,0,37.93
+ENG_IND_2025_TEST14,3,India,Akash Deep,c Atkinson b Overton,66,94,109,12,0,70.21
+ENG_IND_2025_TEST14,3,India,Shubman Gill (c),lbw b Atkinson,11,9,11,2,0,122.22
+ENG_IND_2025_TEST14,3,India,Karun Nair,c †Smith b Atkinson,17,32,50,3,0,53.12
+ENG_IND_2025_TEST14,3,India,Ravindra Jadeja,c Brook b Tongue,53,77,129,5,0,68.83
+ENG_IND_2025_TEST14,3,India,Dhruv Jurel †,lbw b Overton,34,46,55,4,0,73.91
+ENG_IND_2025_TEST14,3,India,Washington Sundar,c Crawley b Tongue,53,46,58,4,4,115.21
+ENG_IND_2025_TEST14,3,India,Mohammed Siraj,lbw b Tongue,0,3,2,0,0,0.0
+ENG_IND_2025_TEST14,3,India,Prasidh Krishna,not out,0,2,25,0,0,0.0
+ENG_IND_2025_TEST14,4,England,Zak Crawley,b Mohammed Siraj,14,36,69,2,0,38.88
+ENG_IND_2025_TEST14,4,England,Ben Duckett,c Rahul b Prasidh Krishna,54,83,112,6,0,65.06
+ENG_IND_2025_TEST14,4,England,Ollie Pope (c),lbw b Mohammed Siraj,27,34,68,5,0,79.41
+ENG_IND_2025_TEST14,4,England,Joe Root,c †Jurel b Prasidh Krishna,105,152,243,12,0,69.07
+ENG_IND_2025_TEST14,4,England,Harry Brook,c Mohammed Siraj b Akash Deep,111,98,160,14,2,113.26
+ENG_IND_2025_TEST14,4,England,Jacob Bethell,b Prasidh Krishna,5,31,43,1,0,16.12
+ENG_IND_2025_TEST14,4,England,Jamie Smith †,c †Jurel b Mohammed Siraj,2,20,39,0,0,10.0
+ENG_IND_2025_TEST14,4,England,Jamie Overton,lbw b Mohammed Siraj,9,17,38,2,0,52.94
+ENG_IND_2025_TEST14,4,England,Gus Atkinson,b Mohammed Siraj,17,29,49,0,1,58.62
+ENG_IND_2025_TEST14,4,England,Josh Tongue,b Prasidh Krishna,0,12,18,0,0,0.0
+ENG_IND_2025_TEST14,4,England,Chris Woakes,not out,0,0,16,0,0,0.0
+IND_SA_2025_TEST22,1,South Africa,Aiden Markram,c †Pant b Bumrah,31,48,54,5,1,64.58
+IND_SA_2025_TEST22,1,South Africa,Ryan Rickelton,b Bumrah,23,22,46,4,0,104.54
+IND_SA_2025_TEST22,1,South Africa,Wiaan Mulder,lbw b Kuldeep Yadav,24,51,81,3,0,47.05
+IND_SA_2025_TEST22,1,South Africa,Temba Bavuma (c),c Jurel b Kuldeep Yadav,3,11,16,0,0,27.27
+IND_SA_2025_TEST22,1,South Africa,Tony de Zorzi,lbw b Bumrah,24,55,71,1,1,43.63
+IND_SA_2025_TEST22,1,South Africa,Tristan Stubbs,not out,15,74,116,1,0,20.27
+IND_SA_2025_TEST22,1,South Africa,Kyle Verreynne †,lbw b Mohammed Siraj,16,36,48,2,0,44.44
+IND_SA_2025_TEST22,1,South Africa,Marco Jansen,b Mohammed Siraj,0,3,4,0,0,0.0
+IND_SA_2025_TEST22,1,South Africa,Corbin Bosch,lbw b Patel,3,23,27,0,0,13.04
+IND_SA_2025_TEST22,1,South Africa,Simon Harmer,b Bumrah,5,5,11,1,0,100.0
+IND_SA_2025_TEST22,1,South Africa,Keshav Maharaj,lbw b Bumrah,0,3,2,0,0,0.0
+IND_SA_2025_TEST22,2,India,Yashasvi Jaiswal,b Jansen,12,27,33,3,0,44.44
+IND_SA_2025_TEST22,2,India,KL Rahul,c Markram b Maharaj,39,119,184,4,1,32.77
+IND_SA_2025_TEST22,2,India,Washington Sundar,c Markram b Harmer,29,82,122,2,1,35.36
+IND_SA_2025_TEST22,2,India,Rishabh Pant †,c †Verreynne b Bosch,27,24,40,2,2,112.5
+IND_SA_2025_TEST22,2,India,Ravindra Jadeja,lbw b Harmer,27,45,64,3,0,60.0
+IND_SA_2025_TEST22,2,India,Dhruv Jurel,c & b Harmer,14,14,20,3,0,100.0
+IND_SA_2025_TEST22,2,India,Axar Patel,c Jansen b Harmer,16,45,63,2,0,35.55
+IND_SA_2025_TEST22,2,India,Kuldeep Yadav,c †Verreynne b Jansen,1,8,5,0,0,12.5
+IND_SA_2025_TEST22,2,India,Mohammed Siraj,b Jansen,1,9,17,0,0,11.11
+IND_SA_2025_TEST22,2,India,Jasprit Bumrah,not out,1,3,11,0,0,33.33
+IND_SA_2025_TEST22,3,South Africa,Ryan Rickelton,lbw b Kuldeep Yadav,11,23,27,1,0,47.82
+IND_SA_2025_TEST22,3,South Africa,Aiden Markram,c Jurel b Jadeja,4,23,34,0,0,17.39
+IND_SA_2025_TEST22,3,South Africa,Wiaan Mulder,c †Pant b Jadeja,11,30,35,1,0,36.66
+IND_SA_2025_TEST22,3,South Africa,Temba Bavuma (c),not out,55,136,183,4,0,40.44
+IND_SA_2025_TEST22,3,South Africa,Tony de Zorzi,c Jurel b Jadeja,2,2,1,0,0,100.0
+IND_SA_2025_TEST22,3,South Africa,Tristan Stubbs,b Jadeja,5,18,22,0,0,27.77
+IND_SA_2025_TEST22,3,South Africa,Kyle Verreynne †,b Patel,9,16,17,1,0,56.25
+IND_SA_2025_TEST22,3,South Africa,Marco Jansen,c Rahul b Kuldeep Yadav,13,16,26,0,1,81.25
+IND_SA_2025_TEST22,3,South Africa,Corbin Bosch,b Bumrah,25,37,49,2,1,67.56
+IND_SA_2025_TEST22,3,South Africa,Simon Harmer,b Mohammed Siraj,7,20,27,0,0,35.0
+IND_SA_2025_TEST22,3,South Africa,Keshav Maharaj,lbw b Mohammed Siraj,0,3,3,0,0,0.0
+IND_SA_2025_TEST22,4,India,Yashasvi Jaiswal,c †Verreynne b Jansen,0,4,3,0,0,0.0
+IND_SA_2025_TEST22,4,India,KL Rahul,c †Verreynne b Jansen,1,6,11,0,0,16.66
+IND_SA_2025_TEST22,4,India,Washington Sundar,c Harmer b Markram,31,92,122,2,0,33.69
+IND_SA_2025_TEST22,4,India,Dhruv Jurel,c Bosch b Harmer,13,34,49,3,0,38.23
+IND_SA_2025_TEST22,4,India,Rishabh Pant †,c & b Harmer,2,13,21,0,0,15.38
+IND_SA_2025_TEST22,4,India,Ravindra Jadeja,lbw b Harmer,18,26,28,2,0,69.23
+IND_SA_2025_TEST22,4,India,Axar Patel,c Bavuma b Maharaj,26,17,30,1,2,152.94
+IND_SA_2025_TEST22,4,India,Kuldeep Yadav,lbw b Harmer,1,13,10,0,0,7.69
+IND_SA_2025_TEST22,4,India,Jasprit Bumrah,not out,0,4,9,0,0,0.0
+IND_SA_2025_TEST22,4,India,Mohammed Siraj,c Markram b Maharaj,0,1,1,0,0,0.0
+IND_SA_2025_TEST23,1,South Africa,Aiden Markram,b Bumrah,38,81,114,5,0,46.91
+IND_SA_2025_TEST23,1,South Africa,Ryan Rickelton,c †Pant b Kuldeep Yadav,35,82,118,5,0,42.68
+IND_SA_2025_TEST23,1,South Africa,Tristan Stubbs,c Rahul b Kuldeep Yadav,49,112,152,4,2,43.75
+IND_SA_2025_TEST23,1,South Africa,Temba Bavuma (c),c Jaiswal b Jadeja,41,92,124,5,0,44.56
+IND_SA_2025_TEST23,1,South Africa,Tony de Zorzi,c †Pant b Mohammed Siraj,28,59,99,3,1,47.45
+IND_SA_2025_TEST23,1,South Africa,Wiaan Mulder,c Jaiswal b Kuldeep Yadav,13,18,18,2,0,72.22
+IND_SA_2025_TEST23,1,South Africa,Senuran Muthusamy,c Jaiswal b Mohammed Siraj,109,206,299,10,2,52.91
+IND_SA_2025_TEST23,1,South Africa,Kyle Verreynne †,st †Pant b Jadeja,45,122,162,5,0,36.88
+IND_SA_2025_TEST23,1,South Africa,Marco Jansen,b Kuldeep Yadav,93,91,147,6,7,102.19
+IND_SA_2025_TEST23,1,South Africa,Simon Harmer,b Bumrah,5,17,25,0,0,29.41
+IND_SA_2025_TEST23,1,South Africa,Keshav Maharaj,not out,12,31,40,1,0,38.7
+IND_SA_2025_TEST23,2,India,Yashasvi Jaiswal,c Jansen b Harmer,58,97,128,7,1,59.79
+IND_SA_2025_TEST23,2,India,KL Rahul,c Markram b Maharaj,22,63,92,2,0,34.92
+IND_SA_2025_TEST23,2,India,Sai Sudharsan,c Rickelton b Harmer,15,40,45,2,0,37.5
+IND_SA_2025_TEST23,2,India,Dhruv Jurel,c Maharaj b Jansen,0,11,16,0,0,0.0
+IND_SA_2025_TEST23,2,India,Rishabh Pant (c)†,c †Verreynne b Jansen,7,8,14,0,1,87.5
+IND_SA_2025_TEST23,2,India,Ravindra Jadeja,c Markram b Jansen,6,18,37,0,0,33.33
+IND_SA_2025_TEST23,2,India,Nitish Kumar Reddy,c Markram b Jansen,10,18,17,1,0,55.55
+IND_SA_2025_TEST23,2,India,Washington Sundar,c Markram b Harmer,48,92,127,2,1,52.17
+IND_SA_2025_TEST23,2,India,Kuldeep Yadav,c Markram b Jansen,19,134,134,3,0,14.17
+IND_SA_2025_TEST23,2,India,Jasprit Bumrah,c †Verreynne b Jansen,5,17,25,1,0,29.41
+IND_SA_2025_TEST23,2,India,Mohammed Siraj,not out,2,6,9,0,0,33.33
+IND_SA_2025_TEST23,3,South Africa,Ryan Rickelton,c Mohammed Siraj b Jadeja,35,64,83,4,0,54.68
+IND_SA_2025_TEST23,3,South Africa,Aiden Markram,b Jadeja,29,84,113,3,0,34.52
+IND_SA_2025_TEST23,3,South Africa,Tristan Stubbs,b Jadeja,94,180,223,9,1,52.22
+IND_SA_2025_TEST23,3,South Africa,Temba Bavuma (c),c Nitish Kumar Reddy b Washington Sundar,3,11,11,0,0,27.27
+IND_SA_2025_TEST23,3,South Africa,Tony de Zorzi,lbw b Jadeja,49,68,102,4,1,72.05
+IND_SA_2025_TEST23,3,South Africa,Wiaan Mulder,not out,35,69,76,5,0,50.72
+IND_SA_2025_TEST23,4,India,Yashasvi Jaiswal,c †Verreynne b Jansen,13,20,29,1,1,65.0
+IND_SA_2025_TEST23,4,India,KL Rahul,b Harmer,6,29,45,0,0,20.68
+IND_SA_2025_TEST23,4,India,Sai Sudharsan,c Markram b Muthusamy,14,139,159,1,0,10.07
+IND_SA_2025_TEST23,4,India,Kuldeep Yadav,b Harmer,5,38,55,1,0,13.15
+IND_SA_2025_TEST23,4,India,Dhruv Jurel,c Markram b Harmer,2,3,2,0,0,66.66
+IND_SA_2025_TEST23,4,India,Rishabh Pant (c)†,c Markram b Harmer,13,16,27,1,1,81.25
+IND_SA_2025_TEST23,4,India,Ravindra Jadeja,st †Verreynne b Maharaj,54,87,119,4,2,62.06
+IND_SA_2025_TEST23,4,India,Washington Sundar,c Markram b Harmer,16,44,48,2,0,36.36
+IND_SA_2025_TEST23,4,India,Nitish Kumar Reddy,c †Verreynne b Harmer,0,3,7,0,0,0.0
+IND_SA_2025_TEST23,4,India,Jasprit Bumrah,not out,1,2,8,0,0,50.0
+IND_SA_2025_TEST23,4,India,Mohammed Siraj,c Jansen b Maharaj,0,4,3,0,0,0.0
+IND_WI_2025_TEST18,1,West Indies,John Campbell,c †Jurel b Bumrah,8,19,30,2,0,42.1
+IND_WI_2025_TEST18,1,West Indies,Tagenarine Chanderpaul,c †Jurel b Mohammed Siraj,0,11,17,0,0,0.0
+IND_WI_2025_TEST18,1,West Indies,Alick Athanaze,c Rahul b Mohammed Siraj,12,24,43,2,0,50.0
+IND_WI_2025_TEST18,1,West Indies,Brandon King,b Mohammed Siraj,13,15,18,3,0,86.66
+IND_WI_2025_TEST18,1,West Indies,Roston Chase (c),c †Jurel b Mohammed Siraj,24,43,76,4,0,55.81
+IND_WI_2025_TEST18,1,West Indies,Shai Hope †,b Kuldeep Yadav,26,36,51,3,0,72.22
+IND_WI_2025_TEST18,1,West Indies,Justin Greaves,b Bumrah,32,48,73,4,0,66.66
+IND_WI_2025_TEST18,1,West Indies,Khary Pierre,lbw b Washington Sundar,11,34,48,2,0,32.35
+IND_WI_2025_TEST18,1,West Indies,Jomel Warrican,c †Jurel b Kuldeep Yadav,8,16,33,1,0,50.0
+IND_WI_2025_TEST18,1,West Indies,Johann Layne,b Bumrah,1,4,6,0,0,25.0
+IND_WI_2025_TEST18,1,West Indies,Jayden Seales,not out,6,16,18,0,0,37.5
+IND_WI_2025_TEST18,2,India,Yashasvi Jaiswal,c †Hope b Seales,36,54,83,7,0,66.66
+IND_WI_2025_TEST18,2,India,KL Rahul,c Greaves b Warrican,100,197,280,12,0,50.76
+IND_WI_2025_TEST18,2,India,Sai Sudharsan,lbw b Chase,7,19,28,0,0,36.84
+IND_WI_2025_TEST18,2,India,Shubman Gill (c),c Greaves b Chase,50,100,129,5,0,50.0
+IND_WI_2025_TEST18,2,India,Dhruv Jurel †,c †Hope b Pierre,125,210,258,15,3,59.52
+IND_WI_2025_TEST18,2,India,Ravindra Jadeja,not out,104,176,240,6,5,59.09
+IND_WI_2025_TEST18,2,India,Washington Sundar,not out,9,13,17,0,0,69.23
+IND_WI_2025_TEST18,3,West Indies,John Campbell,c Sai Sudharsan b Jadeja,14,32,47,1,0,43.75
+IND_WI_2025_TEST18,3,West Indies,Tagenarine Chanderpaul,c Nitish Kumar Reddy b Mohammed Siraj,8,23,32,1,0,34.78
+IND_WI_2025_TEST18,3,West Indies,Alick Athanaze,c & b Washington Sundar,38,74,122,3,0,51.35
+IND_WI_2025_TEST18,3,West Indies,Brandon King,c Rahul b Jadeja,5,18,22,1,0,27.77
+IND_WI_2025_TEST18,3,West Indies,Roston Chase (c),b Kuldeep Yadav,1,4,5,0,0,25.0
+IND_WI_2025_TEST18,3,West Indies,Shai Hope †,c Jaiswal b Jadeja,1,14,13,0,0,7.14
+IND_WI_2025_TEST18,3,West Indies,Justin Greaves,lbw b Mohammed Siraj,25,52,70,4,0,48.07
+IND_WI_2025_TEST18,3,West Indies,Khary Pierre,not out,13,28,42,2,0,46.42
+IND_WI_2025_TEST18,3,West Indies,Jomel Warrican,c Shubman Gill b Mohammed Siraj,0,2,2,0,0,0.0
+IND_WI_2025_TEST18,3,West Indies,Johann Layne,c Mohammed Siraj b Jadeja,14,13,20,3,0,107.69
+IND_WI_2025_TEST18,3,West Indies,Jayden Seales,c & b Kuldeep Yadav,22,12,10,1,2,183.33
+IND_WI_2025_TEST19,1,India,Yashasvi Jaiswal,run out (Chanderpaul/†Imlach),175,258,373,22,0,67.82
+IND_WI_2025_TEST19,1,India,KL Rahul,st †Imlach b Warrican,38,54,86,5,1,70.37
+IND_WI_2025_TEST19,1,India,Sai Sudharsan,lbw b Warrican,87,165,188,12,0,52.72
+IND_WI_2025_TEST19,1,India,Shubman Gill (c),not out,129,196,260,16,2,65.81
+IND_WI_2025_TEST19,1,India,Nitish Kumar Reddy,c Seales b Warrican,43,54,79,4,2,79.62
+IND_WI_2025_TEST19,1,India,Dhruv Jurel †,b Chase,44,79,84,5,0,55.69
+IND_WI_2025_TEST19,2,West Indies,John Campbell,c Sai Sudharsan b Jadeja,10,25,34,2,0,40.0
+IND_WI_2025_TEST19,2,West Indies,Tagenarine Chanderpaul,c Rahul b Jadeja,34,67,108,4,1,50.74
+IND_WI_2025_TEST19,2,West Indies,Alick Athanaze,c Jadeja b Kuldeep Yadav,41,84,94,5,1,48.8
+IND_WI_2025_TEST19,2,West Indies,Shai Hope,b Kuldeep Yadav,36,57,89,5,0,63.15
+IND_WI_2025_TEST19,2,West Indies,Roston Chase (c),c & b Jadeja,0,7,4,0,0,0.0
+IND_WI_2025_TEST19,2,West Indies,Tevin Imlach †,lbw b Kuldeep Yadav,21,67,73,3,0,31.34
+IND_WI_2025_TEST19,2,West Indies,Justin Greaves,lbw b Kuldeep Yadav,17,20,29,3,0,85.0
+IND_WI_2025_TEST19,2,West Indies,Khary Pierre,b Bumrah,23,46,84,3,0,50.0
+IND_WI_2025_TEST19,2,West Indies,Jomel Warrican,b Mohammed Siraj,1,5,5,0,0,20.0
+IND_WI_2025_TEST19,2,West Indies,Anderson Phillip,not out,24,93,99,2,0,25.8
+IND_WI_2025_TEST19,2,West Indies,Jayden Seales,lbw b Kuldeep Yadav,13,25,39,3,0,52.0
+IND_WI_2025_TEST19,3,West Indies,John Campbell,lbw b Jadeja,115,199,265,12,3,57.78
+IND_WI_2025_TEST19,3,West Indies,Tagenarine Chanderpaul,c Shubman Gill b Mohammed Siraj,10,30,34,1,0,33.33
+IND_WI_2025_TEST19,3,West Indies,Alick Athanaze,b Washington Sundar,7,17,23,1,0,41.17
+IND_WI_2025_TEST19,3,West Indies,Shai Hope,b Mohammed Siraj,103,214,286,12,2,48.13
+IND_WI_2025_TEST19,3,West Indies,Roston Chase (c),c sub (D Padikkal) b Kuldeep Yadav,40,72,120,4,1,55.55
+IND_WI_2025_TEST19,3,West Indies,Tevin Imlach †,lbw b Kuldeep Yadav,12,13,31,1,1,92.3
+IND_WI_2025_TEST19,3,West Indies,Justin Greaves,not out,50,85,121,3,0,58.82
+IND_WI_2025_TEST19,3,West Indies,Khary Pierre,c Nitish Kumar Reddy b Kuldeep Yadav,0,2,1,0,0,0.0
+IND_WI_2025_TEST19,3,West Indies,Jomel Warrican,b Bumrah,3,6,12,0,0,50.0
+IND_WI_2025_TEST19,3,West Indies,Anderson Phillip,c †Jurel b Bumrah,2,10,10,0,0,20.0
+IND_WI_2025_TEST19,3,West Indies,Jayden Seales,c Washington Sundar b Bumrah,32,67,82,1,1,47.76
+IND_WI_2025_TEST19,4,India,Yashasvi Jaiswal,c Phillip b Warrican,8,7,10,2,0,114.28
+IND_WI_2025_TEST19,4,India,KL Rahul,not out,58,108,132,6,2,53.7
+IND_WI_2025_TEST19,4,India,Sai Sudharsan,c Hope b Chase,39,76,93,5,0,51.31
+IND_WI_2025_TEST19,4,India,Shubman Gill (c),c Greaves b Chase,13,15,14,1,1,86.66
+IND_WI_2025_TEST19,4,India,Dhruv Jurel †,not out,6,6,10,1,0,100.0
+NZ_WI_2025_TEST24,1,New Zealand,Tom Latham (c),c †Imlach b Greaves,24,85,174,2,0,28.23
+NZ_WI_2025_TEST24,1,New Zealand,Devon Conway,c Greaves b Roach,0,2,3,0,0,0.0
+NZ_WI_2025_TEST24,1,New Zealand,Kane Williamson,c Athanaze b Greaves,52,102,162,6,0,50.98
+NZ_WI_2025_TEST24,1,New Zealand,Rachin Ravindra,b Seales,3,6,17,0,0,50.0
+NZ_WI_2025_TEST24,1,New Zealand,Will Young,c Greaves b Layne,14,38,45,1,0,36.84
+NZ_WI_2025_TEST24,1,New Zealand,Tom Blundell †,b Shields,29,39,77,2,0,74.35
+NZ_WI_2025_TEST24,1,New Zealand,Michael Bracewell,c Chanderpaul b Shields,47,73,129,6,0,64.38
+NZ_WI_2025_TEST24,1,New Zealand,Nathan Smith,c Campbell b Chase,23,61,68,3,0,37.7
+NZ_WI_2025_TEST24,1,New Zealand,Zak Foulkes,c †Imlach b Seales,4,16,35,0,0,25.0
+NZ_WI_2025_TEST24,1,New Zealand,Matt Henry,c Seales b Roach,8,5,6,2,0,160.0
+NZ_WI_2025_TEST24,1,New Zealand,Jacob Duffy,not out,4,2,8,1,0,200.0
+NZ_WI_2025_TEST24,2,West Indies,John Campbell,c Young b Foulkes,1,2,5,0,0,50.0
+NZ_WI_2025_TEST24,2,West Indies,Tagenarine Chanderpaul,c Conway b Foulkes,52,169,273,3,0,30.76
+NZ_WI_2025_TEST24,2,West Indies,Alick Athanaze,b Henry,4,34,37,0,0,11.76
+NZ_WI_2025_TEST24,2,West Indies,Shai Hope,c †Latham b Duffy,56,107,160,4,0,52.33
+NZ_WI_2025_TEST24,2,West Indies,Roston Chase (c),c †Latham b Henry,0,8,13,0,0,0.0
+NZ_WI_2025_TEST24,2,West Indies,Justin Greaves,c †Latham b Henry,0,3,3,0,0,0.0
+NZ_WI_2025_TEST24,2,West Indies,Tevin Imlach †,c †Latham b Duffy,14,66,106,2,0,21.21
+NZ_WI_2025_TEST24,2,West Indies,Kemar Roach,not out,10,57,73,1,0,17.54
+NZ_WI_2025_TEST24,2,West Indies,Johann Layne,c & b Duffy,0,5,5,0,0,0.0
+NZ_WI_2025_TEST24,2,West Indies,Jayden Seales,b Duffy,2,7,13,0,0,28.57
+NZ_WI_2025_TEST24,2,West Indies,Ojay Shields,b Duffy,0,3,3,0,0,0.0
+NZ_WI_2025_TEST24,3,New Zealand,Tom Latham (c),c †Imlach b Roach,145,250,389,12,0,58.0
+NZ_WI_2025_TEST24,3,New Zealand,Devon Conway,c sub (KAR Hodge) b Shields,37,78,127,7,0,47.43
+NZ_WI_2025_TEST24,3,New Zealand,Kane Williamson,c †Imlach b Roach,9,28,28,1,0,32.14
+NZ_WI_2025_TEST24,3,New Zealand,Rachin Ravindra,b Shields,176,185,257,27,1,95.13
+NZ_WI_2025_TEST24,3,New Zealand,Will Young,c Hope b Seales,23,21,48,3,0,109.52
+NZ_WI_2025_TEST24,3,New Zealand,Michael Bracewell,c †Imlach b Roach,24,44,56,3,0,54.54
+NZ_WI_2025_TEST24,3,New Zealand,Zak Foulkes,not out,11,33,51,2,0,33.33
+NZ_WI_2025_TEST24,3,New Zealand,Matt Henry,c †Imlach b Roach,8,6,7,0,1,133.33
+NZ_WI_2025_TEST24,3,New Zealand,Jacob Duffy,c & b Roach,10,9,12,2,0,111.11
+NZ_WI_2025_TEST24,4,West Indies,John Campbell,c Bracewell b Duffy,15,38,60,3,0,39.47
+NZ_WI_2025_TEST24,4,West Indies,Tagenarine Chanderpaul,c †Latham b Duffy,6,45,67,1,0,13.33
+NZ_WI_2025_TEST24,4,West Indies,Alick Athanaze,c Foulkes b Bracewell,5,22,47,1,0,22.72
+NZ_WI_2025_TEST24,4,West Indies,Shai Hope,c †Latham b Duffy,140,234,326,15,2,59.82
+NZ_WI_2025_TEST24,4,West Indies,Roston Chase (c),c †Latham b Henry,4,15,22,1,0,26.66
+NZ_WI_2025_TEST24,4,West Indies,Justin Greaves,not out,202,388,564,19,0,52.06
+NZ_WI_2025_TEST24,4,West Indies,Tevin Imlach †,lbw b Foulkes,4,9,18,0,0,44.44
+NZ_WI_2025_TEST24,4,West Indies,Kemar Roach,not out,58,233,282,8,0,24.89
+NZ_WI_2025_TEST25,1,West Indies,John Campbell,c Mitchell b Rae,44,87,128,6,0,50.57
+NZ_WI_2025_TEST25,1,West Indies,Brandon King,lbw b Tickner,33,55,74,5,1,60.0
+NZ_WI_2025_TEST25,1,West Indies,Kavem Hodge,lbw b Tickner,0,8,10,0,0,0.0
+NZ_WI_2025_TEST25,1,West Indies,Shai Hope,c Williamson b Tickner,47,80,121,8,0,58.75
+NZ_WI_2025_TEST25,1,West Indies,Roston Chase (c),b Tickner,29,69,118,2,0,42.02
+NZ_WI_2025_TEST25,1,West Indies,Justin Greaves,c †Hay b Rae,13,52,56,1,0,25.0
+NZ_WI_2025_TEST25,1,West Indies,Tevin Imlach †,b Phillips,16,31,68,2,0,51.61
+NZ_WI_2025_TEST25,1,West Indies,Kemar Roach,lbw b Rae,0,2,9,0,0,0.0
+NZ_WI_2025_TEST25,1,West Indies,Anderson Phillip,run out (Conway/sub [KDC Clarke]),5,50,65,0,0,10.0
+NZ_WI_2025_TEST25,1,West Indies,Jayden Seales,not out,0,13,28,0,0,0.0
+NZ_WI_2025_TEST25,1,West Indies,Ojay Shields,c Williamson b Duffy,0,6,5,0,0,0.0
+NZ_WI_2025_TEST25,2,New Zealand,Tom Latham (c),b Roach,11,42,58,1,0,26.19
+NZ_WI_2025_TEST25,2,New Zealand,Devon Conway,c †Imlach b Greaves,60,108,169,8,0,55.55
+NZ_WI_2025_TEST25,2,New Zealand,Kane Williamson,b Phillip,37,46,87,7,0,80.43
+NZ_WI_2025_TEST25,2,New Zealand,Rachin Ravindra,c †Imlach b Roach,5,13,19,1,0,38.46
+NZ_WI_2025_TEST25,2,New Zealand,Daryl Mitchell,c †Imlach b Phillip,25,52,104,1,1,48.07
+NZ_WI_2025_TEST25,2,New Zealand,Mitchell Hay †,c Roach b Shields,61,93,128,9,1,65.59
+NZ_WI_2025_TEST25,2,New Zealand,Glenn Phillips,c Phillip b Chase,18,27,61,0,1,66.66
+NZ_WI_2025_TEST25,2,New Zealand,Zak Foulkes,not out,23,43,82,3,0,53.48
+NZ_WI_2025_TEST25,2,New Zealand,Jacob Duffy,c Roach b Phillip,11,13,17,2,0,84.61
+NZ_WI_2025_TEST25,2,New Zealand,Michael Rae,b Seales,13,11,32,1,0,118.18
+NZ_WI_2025_TEST25,3,West Indies,John Campbell,b Rae,14,27,27,3,0,51.85
+NZ_WI_2025_TEST25,3,West Indies,Brandon King,run out (sub [MG Bracewell]/†Hay),22,47,74,4,0,46.8
+NZ_WI_2025_TEST25,3,West Indies,Anderson Phillip,lbw b Duffy,0,3,7,0,0,0.0
+NZ_WI_2025_TEST25,3,West Indies,Kavem Hodge,c sub (WA Young) b Foulkes,35,75,107,5,0,46.66
+NZ_WI_2025_TEST25,3,West Indies,Shai Hope,c & b Rae,5,3,4,1,0,166.66
+NZ_WI_2025_TEST25,3,West Indies,Roston Chase (c),c †Hay b Duffy,2,10,20,0,0,20.0
+NZ_WI_2025_TEST25,3,West Indies,Justin Greaves,lbw b Duffy,25,57,94,3,0,43.85
+NZ_WI_2025_TEST25,3,West Indies,Tevin Imlach †,c Latham b Duffy,5,39,60,0,0,12.82
+NZ_WI_2025_TEST25,3,West Indies,Kemar Roach,not out,5,8,19,1,0,62.5
+NZ_WI_2025_TEST25,3,West Indies,Jayden Seales,c †Hay b Rae,0,6,7,0,0,0.0
+NZ_WI_2025_TEST25,3,West Indies,Ojay Shields,c Rae b Duffy,9,4,4,2,0,225.0
+NZ_WI_2025_TEST25,4,New Zealand,Tom Latham (c),c Hodge b Phillip,9,28,33,1,0,32.14
+NZ_WI_2025_TEST25,4,New Zealand,Devon Conway,not out,28,22,49,6,0,127.27
+NZ_WI_2025_TEST25,4,New Zealand,Kane Williamson,not out,16,12,16,4,0,133.33
+NZ_WI_2025_TEST26,1,New Zealand,Tom Latham (c),c Chase b Roach,137,246,372,15,1,55.69
+NZ_WI_2025_TEST26,1,New Zealand,Devon Conway,lbw b Greaves,227,367,524,31,0,61.85
+NZ_WI_2025_TEST26,1,New Zealand,Jacob Duffy,c †Imlach b Seales,17,25,33,3,0,68.0
+NZ_WI_2025_TEST26,1,New Zealand,Kane Williamson,c †Imlach b Greaves,31,60,90,5,0,51.66
+NZ_WI_2025_TEST26,1,New Zealand,Rachin Ravindra,not out,72,106,177,6,2,67.92
+NZ_WI_2025_TEST26,1,New Zealand,Daryl Mitchell,c †Imlach b Chase,11,30,33,0,1,36.66
+NZ_WI_2025_TEST26,1,New Zealand,Tom Blundell †,c †Imlach b Seales,4,14,19,0,0,28.57
+NZ_WI_2025_TEST26,1,New Zealand,Glenn Phillips,c Chase b Phillip,29,49,60,4,0,59.18
+NZ_WI_2025_TEST26,1,New Zealand,Zak Foulkes,b Phillip,1,5,7,0,0,20.0
+NZ_WI_2025_TEST26,1,New Zealand,Ajaz Patel,not out,30,30,27,3,2,100.0
+NZ_WI_2025_TEST26,2,West Indies,John Campbell,c Latham b Duffy,45,67,102,7,0,67.16
+NZ_WI_2025_TEST26,2,West Indies,Brandon King,b Duffy,63,104,141,10,0,60.57
+NZ_WI_2025_TEST26,2,West Indies,Kavem Hodge,not out,123,275,417,15,0,44.72
+NZ_WI_2025_TEST26,2,West Indies,Tevin Imlach †,c †Blundell b Rae,27,67,83,2,1,40.29
+NZ_WI_2025_TEST26,2,West Indies,Alick Athanaze,b Patel,45,57,66,8,0,78.94
+NZ_WI_2025_TEST26,2,West Indies,Justin Greaves,lbw b Mitchell,43,69,89,6,0,62.31
+NZ_WI_2025_TEST26,2,West Indies,Roston Chase (c),lbw b Patel,2,7,12,0,0,28.57
+NZ_WI_2025_TEST26,2,West Indies,Anderson Phillip,c †Blundell b Duffy,17,64,73,2,0,26.56
+NZ_WI_2025_TEST26,2,West Indies,Shai Hope,c Foulkes b Duffy,4,7,8,0,0,57.14
+NZ_WI_2025_TEST26,2,West Indies,Jayden Seales,b Patel,15,53,38,2,0,28.3
+NZ_WI_2025_TEST26,2,West Indies,Kemar Roach,c †Blundell b Rae,0,2,5,0,0,0.0
+NZ_WI_2025_TEST26,3,New Zealand,Tom Latham (c),c Seales b Hodge,101,130,206,9,2,77.69
+NZ_WI_2025_TEST26,3,New Zealand,Devon Conway,c Seales b Hodge,100,139,175,8,3,71.94
+NZ_WI_2025_TEST26,3,New Zealand,Kane Williamson,not out,40,37,56,2,1,108.1
+NZ_WI_2025_TEST26,3,New Zealand,Rachin Ravindra,not out,46,23,25,0,4,200.0
+NZ_WI_2025_TEST26,4,West Indies,John Campbell,c Phillips b Patel,16,105,142,2,0,15.23
+NZ_WI_2025_TEST26,4,West Indies,Brandon King,c Phillips b Duffy,67,96,138,13,0,69.79
+NZ_WI_2025_TEST26,4,West Indies,Kavem Hodge,c Ravindra b Patel,0,9,12,0,0,0.0
+NZ_WI_2025_TEST26,4,West Indies,Shai Hope,lbw b Patel,3,78,105,0,0,3.84
+NZ_WI_2025_TEST26,4,West Indies,Alick Athanaze,c †Blundell b Duffy,2,9,11,0,0,22.22
+NZ_WI_2025_TEST26,4,West Indies,Justin Greaves,c Mitchell b Duffy,0,13,17,0,0,0.0
+NZ_WI_2025_TEST26,4,West Indies,Roston Chase (c),c Latham b Duffy,5,26,30,0,0,19.23
+NZ_WI_2025_TEST26,4,West Indies,Tevin Imlach †,not out,15,90,114,2,0,16.66
+NZ_WI_2025_TEST26,4,West Indies,Kemar Roach,b Phillips,4,14,18,1,0,28.57
+NZ_WI_2025_TEST26,4,West Indies,Anderson Phillip,lbw b Ravindra,10,38,50,2,0,26.31
+NZ_WI_2025_TEST26,4,West Indies,Jayden Seales,b Duffy,0,5,7,0,0,0.0
+PAK_SA_2025_TEST20,1,Pakistan,Abdullah Shafique,lbw b Rabada,2,3,2,0,0,66.66
+PAK_SA_2025_TEST20,1,Pakistan,Imam-ul-Haq,c de Zorzi b Muthusamy,93,153,225,7,1,60.78
+PAK_SA_2025_TEST20,1,Pakistan,Shan Masood (c),lbw b Subrayen,76,147,180,9,1,51.7
+PAK_SA_2025_TEST20,1,Pakistan,Babar Azam,lbw b Harmer,23,48,47,4,0,47.91
+PAK_SA_2025_TEST20,1,Pakistan,Saud Shakeel,c & b Muthusamy,0,1,1,0,0,0.0
+PAK_SA_2025_TEST20,1,Pakistan,Mohammad Rizwan †,c †Verreynne b Muthusamy,75,140,176,2,2,53.57
+PAK_SA_2025_TEST20,1,Pakistan,Salman Agha,c Muthusamy b Subrayen,93,145,206,5,3,64.13
+PAK_SA_2025_TEST20,1,Pakistan,Noman Ali,b Muthusamy,0,2,1,0,0,0.0
+PAK_SA_2025_TEST20,1,Pakistan,Sajid Khan,c Markram b Muthusamy,0,1,1,0,0,0.0
+PAK_SA_2025_TEST20,1,Pakistan,Shaheen Shah Afridi,b Muthusamy,7,23,26,1,0,30.43
+PAK_SA_2025_TEST20,1,Pakistan,Hasan Ali,not out,0,3,7,0,0,0.0
+PAK_SA_2025_TEST20,2,South Africa,Aiden Markram (c),c †Mohammad Rizwan b Noman Ali,20,37,45,1,0,54.05
+PAK_SA_2025_TEST20,2,South Africa,Ryan Rickelton,c Babar Azam b Agha Salman,71,137,186,9,2,51.82
+PAK_SA_2025_TEST20,2,South Africa,Wiaan Mulder,c †Mohammad Rizwan b Noman Ali,17,41,46,3,0,41.46
+PAK_SA_2025_TEST20,2,South Africa,Tony de Zorzi,c Shaheen Shah Afridi b Noman Ali,104,171,204,10,2,60.81
+PAK_SA_2025_TEST20,2,South Africa,Tristan Stubbs,c †Mohammad Rizwan b Noman Ali,8,17,18,0,0,47.05
+PAK_SA_2025_TEST20,2,South Africa,Dewald Brevis,c Shan Masood b Sajid Khan,0,1,5,0,0,0.0
+PAK_SA_2025_TEST20,2,South Africa,Kyle Verreynne †,lbw b Noman Ali,2,13,14,0,0,15.38
+PAK_SA_2025_TEST20,2,South Africa,Senuran Muthusamy,c Agha Salman b Sajid Khan,11,34,42,1,0,32.35
+PAK_SA_2025_TEST20,2,South Africa,Simon Harmer,not out,19,36,44,2,0,52.77
+PAK_SA_2025_TEST20,2,South Africa,Prenelan Subrayen,c Agha Salman b Noman Ali,4,11,13,0,0,36.36
+PAK_SA_2025_TEST20,2,South Africa,Kagiso Rabada,b Sajid Khan,0,9,5,0,0,0.0
+PAK_SA_2025_TEST20,3,Pakistan,Abdullah Shafique,c & b Muthusamy,41,73,74,6,0,56.16
+PAK_SA_2025_TEST20,3,Pakistan,Imam-ul-Haq,st †Verreynne b Harmer,0,2,7,0,0,0.0
+PAK_SA_2025_TEST20,3,Pakistan,Shan Masood (c),lbw b Harmer,7,17,31,1,0,41.17
+PAK_SA_2025_TEST20,3,Pakistan,Babar Azam,lbw b Rabada,42,72,81,5,0,58.33
+PAK_SA_2025_TEST20,3,Pakistan,Saud Shakeel,c Stubbs b Muthusamy,38,53,85,7,0,71.69
+PAK_SA_2025_TEST20,3,Pakistan,Mohammad Rizwan †,b Harmer,14,27,40,1,0,51.85
+PAK_SA_2025_TEST20,3,Pakistan,Salman Agha,b Muthusamy,4,11,26,0,0,36.36
+PAK_SA_2025_TEST20,3,Pakistan,Shaheen Shah Afridi,c Mulder b Muthusamy,0,6,4,0,0,0.0
+PAK_SA_2025_TEST20,3,Pakistan,Noman Ali,lbw b Muthusamy,11,16,22,0,1,68.75
+PAK_SA_2025_TEST20,3,Pakistan,Sajid Khan,c Brevis b Harmer,1,5,9,0,0,20.0
+PAK_SA_2025_TEST20,3,Pakistan,Hasan Ali,not out,0,0,1,0,0,0.0
+PAK_SA_2025_TEST20,4,South Africa,Ryan Rickelton,c Agha Salman b Sajid Khan,45,145,192,4,0,31.03
+PAK_SA_2025_TEST20,4,South Africa,Aiden Markram (c),b Noman Ali,3,11,23,0,0,27.27
+PAK_SA_2025_TEST20,4,South Africa,Wiaan Mulder,c Agha Salman b Noman Ali,0,3,6,0,0,0.0
+PAK_SA_2025_TEST20,4,South Africa,Tony de Zorzi,lbw b Shaheen Shah Afridi,16,47,50,0,0,34.04
+PAK_SA_2025_TEST20,4,South Africa,Tristan Stubbs,c Agha Salman b Noman Ali,2,8,13,0,0,25.0
+PAK_SA_2025_TEST20,4,South Africa,Dewald Brevis,b Noman Ali,54,54,74,6,2,100.0
+PAK_SA_2025_TEST20,4,South Africa,Kyle Verreynne †,lbw b Shaheen Shah Afridi,19,48,64,1,0,39.58
+PAK_SA_2025_TEST20,4,South Africa,Senuran Muthusamy,lbw b Sajid Khan,6,14,15,0,0,42.85
+PAK_SA_2025_TEST20,4,South Africa,Simon Harmer,not out,14,29,45,1,0,48.27
+PAK_SA_2025_TEST20,4,South Africa,Prenelan Subrayen,b Shaheen Shah Afridi,8,8,11,1,0,100.0
+PAK_SA_2025_TEST20,4,South Africa,Kagiso Rabada,b Shaheen Shah Afridi,0,2,2,0,0,0.0
+PAK_SA_2025_TEST21,1,Pakistan,Abdullah Shafique,c †Verreynne b Harmer,57,146,191,4,0,39.04
+PAK_SA_2025_TEST21,1,Pakistan,Imam-ul-Haq,b Harmer,17,35,51,2,0,48.57
+PAK_SA_2025_TEST21,1,Pakistan,Shan Masood (c),c Jansen b Maharaj,87,176,222,2,3,49.43
+PAK_SA_2025_TEST21,1,Pakistan,Babar Azam,c de Zorzi b Maharaj,16,22,20,3,0,72.72
+PAK_SA_2025_TEST21,1,Pakistan,Saud Shakeel,c Markram b Maharaj,66,147,202,4,0,44.89
+PAK_SA_2025_TEST21,1,Pakistan,Mohammad Rizwan †,lbw b Rabada,19,39,45,2,0,48.71
+PAK_SA_2025_TEST21,1,Pakistan,Salman Agha,lbw b Maharaj,45,76,83,5,0,59.21
+PAK_SA_2025_TEST21,1,Pakistan,Noman Ali,not out,6,19,34,0,0,31.57
+PAK_SA_2025_TEST21,1,Pakistan,Shaheen Shah Afridi,b Maharaj,0,7,8,0,0,0.0
+PAK_SA_2025_TEST21,1,Pakistan,Sajid Khan,c Markram b Maharaj,5,14,11,1,0,35.71
+PAK_SA_2025_TEST21,1,Pakistan,Asif Afridi,b Maharaj,4,3,2,1,0,133.33
+PAK_SA_2025_TEST21,2,South Africa,Aiden Markram (c),c Saud Shakeel b Sajid Khan,32,62,84,4,1,51.61
+PAK_SA_2025_TEST21,2,South Africa,Ryan Rickelton,c †Mohammad Rizwan b Shaheen Shah Afridi,14,26,37,1,0,53.84
+PAK_SA_2025_TEST21,2,South Africa,Tristan Stubbs,lbw b Asif Afridi,76,205,248,6,1,37.07
+PAK_SA_2025_TEST21,2,South Africa,Tony de Zorzi,lbw b Asif Afridi,55,93,130,1,2,59.13
+PAK_SA_2025_TEST21,2,South Africa,Dewald Brevis,c Agha Salman b Asif Afridi,0,4,8,0,0,0.0
+PAK_SA_2025_TEST21,2,South Africa,Kyle Verreynne †,c †Mohammad Rizwan b Asif Afridi,10,29,25,0,0,34.48
+PAK_SA_2025_TEST21,2,South Africa,Senuran Muthusamy,not out,89,155,214,8,0,57.41
+PAK_SA_2025_TEST21,2,South Africa,Simon Harmer,lbw b Asif Afridi,2,7,7,0,0,28.57
+PAK_SA_2025_TEST21,2,South Africa,Marco Jansen,lbw b Noman Ali,12,26,34,1,0,46.15
+PAK_SA_2025_TEST21,2,South Africa,Keshav Maharaj,st †Mohammad Rizwan b Noman Ali,30,53,58,3,0,56.6
+PAK_SA_2025_TEST21,2,South Africa,Kagiso Rabada,c Abdullah Shafique b Asif Afridi,71,61,72,4,4,116.39
+PAK_SA_2025_TEST21,3,Pakistan,Imam-ul-Haq,lbw b Harmer,9,14,14,1,0,64.28
+PAK_SA_2025_TEST21,3,Pakistan,Abdullah Shafique,c Jansen b Rabada,6,19,26,0,0,31.57
+PAK_SA_2025_TEST21,3,Pakistan,Shan Masood (c),lbw b Harmer,0,5,7,0,0,0.0
+PAK_SA_2025_TEST21,3,Pakistan,Babar Azam,lbw b Harmer,50,87,113,7,0,57.47
+PAK_SA_2025_TEST21,3,Pakistan,Saud Shakeel,c Markram b Harmer,11,43,48,1,0,25.58
+PAK_SA_2025_TEST21,3,Pakistan,Mohammad Rizwan †,c de Zorzi b Harmer,18,64,77,1,0,28.12
+PAK_SA_2025_TEST21,3,Pakistan,Salman Agha,b Maharaj,28,42,53,2,0,66.66
+PAK_SA_2025_TEST21,3,Pakistan,Noman Ali,c †Verreynne b Harmer,0,3,7,0,0,0.0
+PAK_SA_2025_TEST21,3,Pakistan,Shaheen Shah Afridi,run out (Rickelton),0,5,3,0,0,0.0
+PAK_SA_2025_TEST21,3,Pakistan,Sajid Khan,st †Verreynne b Maharaj,13,16,30,1,1,81.25
+PAK_SA_2025_TEST21,3,Pakistan,Asif Afridi,not out,0,2,6,0,0,0.0
+PAK_SA_2025_TEST21,4,South Africa,Ryan Rickelton,not out,25,29,49,2,1,86.2
+PAK_SA_2025_TEST21,4,South Africa,Aiden Markram (c),lbw b Noman Ali,42,45,42,8,0,93.33
+PAK_SA_2025_TEST21,4,South Africa,Tristan Stubbs,c Agha Salman b Noman Ali,0,4,2,0,0,0.0
+PAK_SA_2025_TEST21,4,South Africa,Tony de Zorzi,not out,0,0,2,0,0,0.0
+PAK_WI_2025_TEST03,1,Pakistan,Shan Masood (c),c †Imlach b Motie,11,29,34,1,0,37.93
+PAK_WI_2025_TEST03,1,Pakistan,Muhammad Hurraira,c †Imlach b Seales,6,15,23,0,0,40.0
+PAK_WI_2025_TEST03,1,Pakistan,Babar Azam,c †Imlach b Seales,8,20,39,0,0,40.0
+PAK_WI_2025_TEST03,1,Pakistan,Kamran Ghulam,lbw b Seales,5,6,8,1,0,83.33
+PAK_WI_2025_TEST03,1,Pakistan,Saud Shakeel,c †Imlach b Sinclair,84,157,186,6,0,53.5
+PAK_WI_2025_TEST03,1,Pakistan,Mohammad Rizwan †,lbw b Sinclair,71,133,192,9,0,53.38
+PAK_WI_2025_TEST03,1,Pakistan,Salman Agha,b Warrican,2,8,10,0,0,25.0
+PAK_WI_2025_TEST03,1,Pakistan,Noman Ali,run out (Sinclair/Greaves),0,5,5,0,0,0.0
+PAK_WI_2025_TEST03,1,Pakistan,Sajid Khan,b Warrican,18,25,30,1,1,72.0
+PAK_WI_2025_TEST03,1,Pakistan,Khurram Shahzad,c Brathwaite b Warrican,7,17,18,1,0,41.17
+PAK_WI_2025_TEST03,1,Pakistan,Abrar Ahmed,not out,0,3,7,0,0,0.0
+PAK_WI_2025_TEST03,2,West Indies,Kraigg Brathwaite (c),b Sajid Khan,11,17,21,1,0,64.7
+PAK_WI_2025_TEST03,2,West Indies,Mikyle Louis,b Sajid Khan,1,5,9,0,0,20.0
+PAK_WI_2025_TEST03,2,West Indies,Keacy Carty,c Muhammad Hurraira b Sajid Khan,0,1,1,0,0,0.0
+PAK_WI_2025_TEST03,2,West Indies,Kavem Hodge,c & b Sajid Khan,4,6,12,1,0,66.66
+PAK_WI_2025_TEST03,2,West Indies,Alick Athanaze,lbw b Noman Ali,6,24,40,0,0,25.0
+PAK_WI_2025_TEST03,2,West Indies,Justin Greaves,b Noman Ali,4,16,18,0,0,25.0
+PAK_WI_2025_TEST03,2,West Indies,Tevin Imlach †,lbw b Noman Ali,6,6,7,1,0,100.0
+PAK_WI_2025_TEST03,2,West Indies,Kevin Sinclair,c Kamran Ghulam b Noman Ali,11,17,16,1,0,64.7
+PAK_WI_2025_TEST03,2,West Indies,Gudakesh Motie,b Noman Ali,19,25,28,3,0,76.0
+PAK_WI_2025_TEST03,2,West Indies,Jomel Warrican,not out,31,24,36,4,1,129.16
+PAK_WI_2025_TEST03,2,West Indies,Jayden Seales,c †Mohammad Rizwan b Abrar Ahmed,22,13,13,0,3,169.23
+PAK_WI_2025_TEST03,3,Pakistan,Shan Masood (c),run out (Hodge/Warrican),52,70,107,2,2,74.28
+PAK_WI_2025_TEST03,3,Pakistan,Muhammad Hurraira,lbw b Warrican,29,58,62,3,0,50.0
+PAK_WI_2025_TEST03,3,Pakistan,Babar Azam,lbw b Warrican,5,11,13,0,0,45.45
+PAK_WI_2025_TEST03,3,Pakistan,Kamran Ghulam,c †Imlach b Warrican,27,66,78,4,0,40.9
+PAK_WI_2025_TEST03,3,Pakistan,Saud Shakeel,c Greaves b Warrican,2,9,14,0,0,22.22
+PAK_WI_2025_TEST03,3,Pakistan,Mohammad Rizwan †,c Hodge b Warrican,2,6,10,0,0,33.33
+PAK_WI_2025_TEST03,3,Pakistan,Salman Agha,c Louis b Motie,14,38,59,1,0,36.84
+PAK_WI_2025_TEST03,3,Pakistan,Noman Ali,lbw b Warrican,9,15,16,0,0,60.0
+PAK_WI_2025_TEST03,3,Pakistan,Sajid Khan,c Brathwaite b Warrican,5,6,8,1,0,83.33
+PAK_WI_2025_TEST03,3,Pakistan,Khurram Shahzad,run out (Warrican),0,0,3,0,0,0.0
+PAK_WI_2025_TEST03,3,Pakistan,Abrar Ahmed,not out,0,2,6,0,0,0.0
+PAK_WI_2025_TEST03,4,West Indies,Kraigg Brathwaite (c),c Khurram Shahzad b Sajid Khan,12,13,15,2,0,92.3
+PAK_WI_2025_TEST03,4,West Indies,Mikyle Louis,b Sajid Khan,13,36,45,0,0,36.11
+PAK_WI_2025_TEST03,4,West Indies,Keacy Carty,c †Mohammad Rizwan b Sajid Khan,6,6,7,1,0,100.0
+PAK_WI_2025_TEST03,4,West Indies,Kavem Hodge,b Sajid Khan,0,17,12,0,0,0.0
+PAK_WI_2025_TEST03,4,West Indies,Alick Athanaze,lbw b Sajid Khan,55,68,100,7,0,80.88
+PAK_WI_2025_TEST03,4,West Indies,Justin Greaves,lbw b Noman Ali,9,8,12,2,0,112.5
+PAK_WI_2025_TEST03,4,West Indies,Tevin Imlach †,c †Mohammad Rizwan b Abrar Ahmed,14,30,36,1,0,46.66
+PAK_WI_2025_TEST03,4,West Indies,Kevin Sinclair,c Agha Salman b Abrar Ahmed,10,35,34,1,0,28.57
+PAK_WI_2025_TEST03,4,West Indies,Gudakesh Motie,c Agha Salman b Abrar Ahmed,0,1,1,0,0,0.0
+PAK_WI_2025_TEST03,4,West Indies,Jomel Warrican,b Abrar Ahmed,0,3,7,0,0,0.0
+PAK_WI_2025_TEST03,4,West Indies,Jayden Seales,not out,0,2,3,0,0,0.0
+PAK_WI_2025_TEST04,1,West Indies,Kraigg Brathwaite (c),lbw b Noman Ali,9,19,43,1,0,47.36
+PAK_WI_2025_TEST04,1,West Indies,Mikyle Louis,c †Mohammad Rizwan b Kashif Ali,4,10,8,0,0,40.0
+PAK_WI_2025_TEST04,1,West Indies,Amir Jangoo,lbw b Sajid Khan,0,4,4,0,0,0.0
+PAK_WI_2025_TEST04,1,West Indies,Kavem Hodge,c Muhammad Hurraira b Abrar Ahmed,21,38,63,1,0,55.26
+PAK_WI_2025_TEST04,1,West Indies,Alick Athanaze,lbw b Sajid Khan,0,3,6,0,0,0.0
+PAK_WI_2025_TEST04,1,West Indies,Justin Greaves,c Babar Azam b Noman Ali,1,3,3,0,0,33.33
+PAK_WI_2025_TEST04,1,West Indies,Tevin Imlach †,lbw b Noman Ali,0,1,1,0,0,0.0
+PAK_WI_2025_TEST04,1,West Indies,Kevin Sinclair,c Babar Azam b Noman Ali,0,1,1,0,0,0.0
+PAK_WI_2025_TEST04,1,West Indies,Gudakesh Motie,b Noman Ali,55,87,110,4,0,63.21
+PAK_WI_2025_TEST04,1,West Indies,Kemar Roach,lbw b Noman Ali,25,45,41,2,0,55.55
+PAK_WI_2025_TEST04,1,West Indies,Jomel Warrican,not out,36,40,49,1,2,90.0
+PAK_WI_2025_TEST04,2,Pakistan,Shan Masood (c),b Roach,15,27,32,1,0,55.55
+PAK_WI_2025_TEST04,2,Pakistan,Muhammad Hurraira,lbw b Roach,9,13,22,1,0,69.23
+PAK_WI_2025_TEST04,2,Pakistan,Babar Azam,b Motie,1,5,4,0,0,20.0
+PAK_WI_2025_TEST04,2,Pakistan,Kamran Ghulam,c Athanaze b Motie,16,41,37,1,0,39.02
+PAK_WI_2025_TEST04,2,Pakistan,Saud Shakeel,c Roach b Warrican,32,62,95,2,0,51.61
+PAK_WI_2025_TEST04,2,Pakistan,Mohammad Rizwan †,st †Imlach b Warrican,49,75,82,8,0,65.33
+PAK_WI_2025_TEST04,2,Pakistan,Salman Agha,b Motie,9,32,34,1,0,28.12
+PAK_WI_2025_TEST04,2,Pakistan,Noman Ali,c Athanaze b Warrican,0,2,1,0,0,0.0
+PAK_WI_2025_TEST04,2,Pakistan,Sajid Khan,not out,16,20,23,2,0,80.0
+PAK_WI_2025_TEST04,2,Pakistan,Abrar Ahmed,b Warrican,2,6,3,0,0,33.33
+PAK_WI_2025_TEST04,2,Pakistan,Kashif Ali,run out (Sinclair/†Imlach),0,0,7,0,0,0.0
+PAK_WI_2025_TEST04,3,West Indies,Kraigg Brathwaite (c),st †Mohammad Rizwan b Noman Ali,52,74,97,4,2,70.27
+PAK_WI_2025_TEST04,3,West Indies,Mikyle Louis,c Shan Masood b Noman Ali,7,30,48,0,0,23.33
+PAK_WI_2025_TEST04,3,West Indies,Amir Jangoo,c Agha Salman b Sajid Khan,30,52,63,3,0,57.69
+PAK_WI_2025_TEST04,3,West Indies,Kavem Hodge,st †Mohammad Rizwan b Noman Ali,15,20,38,1,0,75.0
+PAK_WI_2025_TEST04,3,West Indies,Alick Athanaze,lbw b Noman Ali,6,22,32,0,0,27.27
+PAK_WI_2025_TEST04,3,West Indies,Justin Greaves,c Sajid Khan b Abrar Ahmed,10,22,27,0,0,45.45
+PAK_WI_2025_TEST04,3,West Indies,Tevin Imlach †,lbw b Kashif Ali,35,57,76,1,0,61.4
+PAK_WI_2025_TEST04,3,West Indies,Kevin Sinclair,b Sajid Khan,28,51,43,2,0,54.9
+PAK_WI_2025_TEST04,3,West Indies,Gudakesh Motie,lbw b Sajid Khan,18,27,35,1,0,66.66
+PAK_WI_2025_TEST04,3,West Indies,Jomel Warrican,c Babar Azam b Sajid Khan,18,26,40,1,0,69.23
+PAK_WI_2025_TEST04,3,West Indies,Kemar Roach,not out,4,17,17,1,0,23.52
+PAK_WI_2025_TEST04,4,Pakistan,Shan Masood (c),lbw b Sinclair,2,3,5,0,0,66.66
+PAK_WI_2025_TEST04,4,Pakistan,Muhammad Hurraira,lbw b Motie,2,9,11,0,0,22.22
+PAK_WI_2025_TEST04,4,Pakistan,Babar Azam,c Athanaze b Sinclair,31,67,61,2,0,46.26
+PAK_WI_2025_TEST04,4,Pakistan,Kamran Ghulam,c Jangoo b Warrican,19,29,30,2,0,65.51
+PAK_WI_2025_TEST04,4,Pakistan,Saud Shakeel,c Hodge b Sinclair,13,30,35,1,0,43.33
+PAK_WI_2025_TEST04,4,Pakistan,Kashif Ali,b Warrican,1,12,15,0,0,8.33
+PAK_WI_2025_TEST04,4,Pakistan,Mohammad Rizwan †,b Warrican,25,62,61,1,0,40.32
+PAK_WI_2025_TEST04,4,Pakistan,Salman Agha,lbw b Warrican,15,33,44,0,0,45.45
+PAK_WI_2025_TEST04,4,Pakistan,Sajid Khan,b Warrican,7,15,20,0,0,46.66
+PAK_WI_2025_TEST04,4,Pakistan,Noman Ali,c Warrican b Motie,6,6,5,0,1,100.0
+PAK_WI_2025_TEST04,4,Pakistan,Abrar Ahmed,not out,0,0,5,0,0,0.0
+SL_AUS_2025_TEST05,1,Australia,Usman Khawaja,c †BKG Mendis b Jayasuriya,232,352,503,16,1,65.9
+SL_AUS_2025_TEST05,1,Australia,Travis Head,c Chandimal b Jayasuriya,57,40,58,10,1,142.5
+SL_AUS_2025_TEST05,1,Australia,Marnus Labuschagne,c de Silva b Vandersay,20,50,52,2,0,40.0
+SL_AUS_2025_TEST05,1,Australia,Steven Smith (c),lbw b Vandersay,141,251,263,12,2,56.17
+SL_AUS_2025_TEST05,1,Australia,Josh Inglis,c PHKD Mendis b Jayasuriya,102,94,146,10,1,108.51
+SL_AUS_2025_TEST05,1,Australia,Alex Carey †,not out,46,69,116,1,0,66.66
+SL_AUS_2025_TEST05,1,Australia,Beau Webster,c PHKD Mendis b Vandersay,23,50,73,1,0,46.0
+SL_AUS_2025_TEST05,1,Australia,Mitchell Starc,not out,19,19,20,2,1,100.0
+SL_AUS_2025_TEST05,2,Sri Lanka,Oshada Fernando,lbw b Kuhnemann,7,10,11,1,0,70.0
+SL_AUS_2025_TEST05,2,Sri Lanka,Dimuth Karunaratne,c sub (NA McSweeney) b Starc,7,13,22,1,0,53.84
+SL_AUS_2025_TEST05,2,Sri Lanka,Dinesh Chandimal,lbw b Lyon,72,139,191,9,0,51.79
+SL_AUS_2025_TEST05,2,Sri Lanka,Angelo Mathews,c Head b Lyon,7,18,22,1,0,38.88
+SL_AUS_2025_TEST05,2,Sri Lanka,Kamindu Mendis,c †Carey b Starc,15,38,41,1,1,39.47
+SL_AUS_2025_TEST05,2,Sri Lanka,Dhananjaya de Silva (c),st †Carey b Kuhnemann,22,34,46,3,0,64.7
+SL_AUS_2025_TEST05,2,Sri Lanka,Kusal Mendis †,c Murphy b Kuhnemann,21,40,57,1,1,52.5
+SL_AUS_2025_TEST05,2,Sri Lanka,Prabath Jayasuriya,st †Carey b Kuhnemann,0,6,10,0,0,0.0
+SL_AUS_2025_TEST05,2,Sri Lanka,Jeffrey Vandersay,c Starc b Kuhnemann,4,7,14,1,0,57.14
+SL_AUS_2025_TEST05,2,Sri Lanka,Nishan Peiris,c Inglis b Lyon,5,9,5,1,0,55.55
+SL_AUS_2025_TEST05,2,Sri Lanka,Asitha Fernando,not out,0,1,2,0,0,0.0
+SL_AUS_2025_TEST05,3,Sri Lanka,Oshada Fernando,lbw b Starc,6,10,11,1,0,60.0
+SL_AUS_2025_TEST05,3,Sri Lanka,Dimuth Karunaratne,b Murphy,0,4,18,0,0,0.0
+SL_AUS_2025_TEST05,3,Sri Lanka,Dinesh Chandimal,c Head b Lyon,31,49,66,3,0,63.26
+SL_AUS_2025_TEST05,3,Sri Lanka,Angelo Mathews,c Head b Lyon,41,59,90,6,0,69.49
+SL_AUS_2025_TEST05,3,Sri Lanka,Kamindu Mendis,c Starc b Kuhnemann,32,26,26,4,1,123.07
+SL_AUS_2025_TEST05,3,Sri Lanka,Dhananjaya de Silva (c),c Webster b Kuhnemann,39,50,59,8,0,78.0
+SL_AUS_2025_TEST05,3,Sri Lanka,Kusal Mendis †,st †Carey b Lyon,34,47,64,4,0,72.34
+SL_AUS_2025_TEST05,3,Sri Lanka,Prabath Jayasuriya,b Lyon,1,3,11,0,0,33.33
+SL_AUS_2025_TEST05,3,Sri Lanka,Jeffrey Vandersay,c Starc b Kuhnemann,53,47,50,7,2,112.76
+SL_AUS_2025_TEST05,3,Sri Lanka,Nishan Peiris,b Kuhnemann,0,14,18,0,0,0.0
+SL_AUS_2025_TEST05,3,Sri Lanka,Asitha Fernando,not out,6,18,26,0,1,33.33
+SL_AUS_2025_TEST06,1,Sri Lanka,Pathum Nissanka,b Lyon,11,31,33,2,0,35.48
+SL_AUS_2025_TEST06,1,Sri Lanka,Dimuth Karunaratne,b Lyon,36,83,124,3,0,43.37
+SL_AUS_2025_TEST06,1,Sri Lanka,Dinesh Chandimal,st †Carey b Kuhnemann,74,163,207,6,1,45.39
+SL_AUS_2025_TEST06,1,Sri Lanka,Angelo Mathews,c †Carey b Lyon,1,26,21,0,0,3.84
+SL_AUS_2025_TEST06,1,Sri Lanka,Kamindu Mendis,c Smith b Head,13,21,28,2,0,61.9
+SL_AUS_2025_TEST06,1,Sri Lanka,Dhananjaya de Silva (c),c Webster b Starc,0,1,2,0,0,0.0
+SL_AUS_2025_TEST06,1,Sri Lanka,Kusal Mendis †,not out,85,139,214,10,1,61.15
+SL_AUS_2025_TEST06,1,Sri Lanka,Ramesh Mendis,c †Carey b Starc,28,94,93,2,0,29.78
+SL_AUS_2025_TEST06,1,Sri Lanka,Prabath Jayasuriya,c Smith b Starc,0,1,1,0,0,0.0
+SL_AUS_2025_TEST06,1,Sri Lanka,Nishan Peiris,b Kuhnemann,0,3,11,0,0,0.0
+SL_AUS_2025_TEST06,1,Sri Lanka,Lahiru Kumara,c Webster b Kuhnemann,2,26,44,0,0,7.69
+SL_AUS_2025_TEST06,2,Australia,Travis Head,c de Silva b Peiris,21,22,23,3,0,95.45
+SL_AUS_2025_TEST06,2,Australia,Usman Khawaja,lbw b Peiris,36,57,90,3,0,63.15
+SL_AUS_2025_TEST06,2,Australia,Marnus Labuschagne,lbw b Jayasuriya,4,6,6,1,0,66.66
+SL_AUS_2025_TEST06,2,Australia,Steven Smith (c),c †BKG Mendis b Jayasuriya,131,254,301,10,1,51.57
+SL_AUS_2025_TEST06,2,Australia,Alex Carey †,b Jayasuriya,156,188,272,15,2,82.97
+SL_AUS_2025_TEST06,2,Australia,Josh Inglis,b Jayasuriya,0,2,1,0,0,0.0
+SL_AUS_2025_TEST06,2,Australia,Beau Webster,b RTM Mendis,31,62,79,3,0,50.0
+SL_AUS_2025_TEST06,2,Australia,Cooper Connolly,c RTM Mendis b Peiris,4,6,8,1,0,66.66
+SL_AUS_2025_TEST06,2,Australia,Mitchell Starc,b Jayasuriya,8,29,35,0,0,27.58
+SL_AUS_2025_TEST06,2,Australia,Nathan Lyon,not out,2,6,11,0,0,33.33
+SL_AUS_2025_TEST06,2,Australia,Matthew Kuhnemann,b RTM Mendis,6,8,7,1,0,75.0
+SL_AUS_2025_TEST06,3,Sri Lanka,Pathum Nissanka,b Kuhnemann,8,8,7,2,0,100.0
+SL_AUS_2025_TEST06,3,Sri Lanka,Dimuth Karunaratne,c †Carey b Kuhnemann,14,28,45,1,0,50.0
+SL_AUS_2025_TEST06,3,Sri Lanka,Dinesh Chandimal,c Webster b Lyon,12,40,43,1,0,30.0
+SL_AUS_2025_TEST06,3,Sri Lanka,Angelo Mathews,c Webster b Lyon,76,149,173,4,1,51.0
+SL_AUS_2025_TEST06,3,Sri Lanka,Kamindu Mendis,c Khawaja b Lyon,14,35,43,1,0,40.0
+SL_AUS_2025_TEST06,3,Sri Lanka,Dhananjaya de Silva (c),c Smith b Kuhnemann,23,46,49,4,0,50.0
+SL_AUS_2025_TEST06,3,Sri Lanka,Kusal Mendis †,c Smith b Lyon,50,54,103,5,1,92.59
+SL_AUS_2025_TEST06,3,Sri Lanka,Ramesh Mendis,c Head b Webster,0,6,6,0,0,0.0
+SL_AUS_2025_TEST06,3,Sri Lanka,Prabath Jayasuriya,c Smith b Kuhnemann,6,12,17,0,0,50.0
+SL_AUS_2025_TEST06,3,Sri Lanka,Lahiru Kumara,b Webster,9,18,26,1,0,50.0
+SL_AUS_2025_TEST06,3,Sri Lanka,Nishan Peiris,not out,4,14,20,0,0,28.57
+SL_AUS_2025_TEST06,4,Australia,Usman Khawaja,not out,27,44,65,3,0,61.36
+SL_AUS_2025_TEST06,4,Australia,Travis Head,c †BKG Mendis b Jayasuriya,20,23,25,3,0,86.95
+SL_AUS_2025_TEST06,4,Australia,Marnus Labuschagne,not out,26,39,38,4,0,66.66
+SL_BAN_2025_TEST08,1,Bangladesh,Shadman Islam,c de Silva b Ratnayake,14,53,68,1,0,26.41
+SL_BAN_2025_TEST08,1,Bangladesh,Anamul Haque,c †BKG Mendis b Fernando,0,10,22,0,0,0.0
+SL_BAN_2025_TEST08,1,Bangladesh,Mominul Haque,c de Silva b Ratnayake,29,33,52,4,0,87.87
+SL_BAN_2025_TEST08,1,Bangladesh,Najmul Hossain Shanto (c),c Mathews b Fernando,148,279,332,15,1,53.04
+SL_BAN_2025_TEST08,1,Bangladesh,Mushfiqur Rahim,lbw b Fernando,163,350,519,9,0,46.57
+SL_BAN_2025_TEST08,1,Bangladesh,Litton Das †,c †BKG Mendis b Ratnayake,90,123,199,11,1,73.17
+SL_BAN_2025_TEST08,1,Bangladesh,Jaker Ali,b Rathnayake,8,16,34,1,0,50.0
+SL_BAN_2025_TEST08,1,Bangladesh,Nayeem Hasan,c †BKG Mendis b Rathnayake,11,30,41,1,0,36.66
+SL_BAN_2025_TEST08,1,Bangladesh,Taijul Islam,b Rathnayake,6,7,6,1,0,85.71
+SL_BAN_2025_TEST08,1,Bangladesh,Hasan Mahmud,not out,7,15,28,1,0,46.66
+SL_BAN_2025_TEST08,1,Bangladesh,Nahid Rana,c †BKG Mendis b Fernando,0,8,20,0,0,0.0
+SL_BAN_2025_TEST08,2,Sri Lanka,Pathum Nissanka,b Hasan Mahmud,187,256,344,23,1,73.04
+SL_BAN_2025_TEST08,2,Sri Lanka,Lahiru Udara,c & b Taijul Islam,29,34,54,6,0,85.29
+SL_BAN_2025_TEST08,2,Sri Lanka,Dinesh Chandimal,c Shadman Islam b Nayeem Hasan,54,119,154,4,0,45.37
+SL_BAN_2025_TEST08,2,Sri Lanka,Angelo Mathews,c †Litton Das b Mominul Haque,39,69,89,3,1,56.52
+SL_BAN_2025_TEST08,2,Sri Lanka,Kamindu Mendis,c †Litton Das b Nayeem Hasan,87,148,223,8,1,58.78
+SL_BAN_2025_TEST08,2,Sri Lanka,Dhananjaya de Silva (c),c †Litton Das b Nayeem Hasan,19,36,44,2,0,52.77
+SL_BAN_2025_TEST08,2,Sri Lanka,Kusal Mendis †,c †Litton Das b Hasan Mahmud,5,17,20,1,0,29.41
+SL_BAN_2025_TEST08,2,Sri Lanka,Milan Rathnayake,b Hasan Mahmud,39,83,107,3,1,46.98
+SL_BAN_2025_TEST08,2,Sri Lanka,Tharindu Ratnayake,b Nayeem Hasan,0,7,8,0,0,0.0
+SL_BAN_2025_TEST08,2,Sri Lanka,Prabath Jayasuriya,not out,11,13,21,2,0,84.61
+SL_BAN_2025_TEST08,2,Sri Lanka,Asitha Fernando,b Nayeem Hasan,4,8,17,1,0,50.0
+SL_BAN_2025_TEST08,3,Bangladesh,Shadman Islam,lbw b Rathnayake,76,126,162,7,0,60.31
+SL_BAN_2025_TEST08,3,Bangladesh,Anamul Haque,c †BKG Mendis b Jayasuriya,4,20,33,0,0,20.0
+SL_BAN_2025_TEST08,3,Bangladesh,Mominul Haque,c Igalagamage b Ratnayake,14,40,41,0,1,35.0
+SL_BAN_2025_TEST08,3,Bangladesh,Najmul Hossain Shanto (c),not out,125,199,261,9,3,62.81
+SL_BAN_2025_TEST08,3,Bangladesh,Mushfiqur Rahim,run out (Ratnayake),49,102,126,4,0,48.03
+SL_BAN_2025_TEST08,3,Bangladesh,Litton Das †,b Ratnayake,3,5,3,0,0,60.0
+SL_BAN_2025_TEST08,3,Bangladesh,Jaker Ali,st †BKG Mendis b Ratnayake,2,7,10,0,0,28.57
+SL_BAN_2025_TEST08,3,Bangladesh,Nayeem Hasan,not out,7,23,30,0,0,30.43
+SL_BAN_2025_TEST08,4,Sri Lanka,Pathum Nissanka,c Najmul Hossain Shanto b Nayeem Hasan,24,25,27,4,0,96.0
+SL_BAN_2025_TEST08,4,Sri Lanka,Lahiru Udara,st †Litton Das b Taijul Islam,9,13,24,2,0,69.23
+SL_BAN_2025_TEST08,4,Sri Lanka,Dinesh Chandimal,b Taijul Islam,6,44,58,0,0,13.63
+SL_BAN_2025_TEST08,4,Sri Lanka,Angelo Mathews,c Mominul Haque b Taijul Islam,8,45,44,1,0,17.77
+SL_BAN_2025_TEST08,4,Sri Lanka,Kamindu Mendis,not out,12,35,39,1,0,34.28
+SL_BAN_2025_TEST08,4,Sri Lanka,Dhananjaya de Silva (c),not out,12,30,27,1,1,40.0
+SL_BAN_2025_TEST09,1,Bangladesh,Shadman Islam,c de Silva b Ratnayake,46,93,132,7,0,49.46
+SL_BAN_2025_TEST09,1,Bangladesh,Anamul Haque,b AM Fernando,0,10,21,0,0,0.0
+SL_BAN_2025_TEST09,1,Bangladesh,Mominul Haque,c sub (P Rathnayake) b de Silva,21,39,53,3,0,53.84
+SL_BAN_2025_TEST09,1,Bangladesh,Najmul Hossain Shanto (c),c †BKG Mendis b MVT Fernando,8,31,49,0,0,25.8
+SL_BAN_2025_TEST09,1,Bangladesh,Mushfiqur Rahim,c MVT Fernando b Dinusha,35,75,111,5,0,46.66
+SL_BAN_2025_TEST09,1,Bangladesh,Litton Das †,c †BKG Mendis b Dinusha,34,56,77,2,1,60.71
+SL_BAN_2025_TEST09,1,Bangladesh,Mehidy Hasan Miraz,c PHKD Mendis b MVT Fernando,31,42,71,3,0,73.8
+SL_BAN_2025_TEST09,1,Bangladesh,Nayeem Hasan,b AM Fernando,25,51,70,2,0,49.01
+SL_BAN_2025_TEST09,1,Bangladesh,Taijul Islam,c Chandimal b Dinusha,33,60,79,5,0,55.0
+SL_BAN_2025_TEST09,1,Bangladesh,Ebadot Hossain,lbw b AM Fernando,8,13,23,1,0,61.53
+SL_BAN_2025_TEST09,1,Bangladesh,Nahid Rana,not out,0,7,27,0,0,0.0
+SL_BAN_2025_TEST09,2,Sri Lanka,Pathum Nissanka,c Anamul Haque b Taijul Islam,158,254,377,19,0,62.2
+SL_BAN_2025_TEST09,2,Sri Lanka,Lahiru Udara,lbw b Taijul Islam,40,65,90,4,0,61.53
+SL_BAN_2025_TEST09,2,Sri Lanka,Dinesh Chandimal,c †Litton Das b Nayeem Hasan,93,153,241,10,1,60.78
+SL_BAN_2025_TEST09,2,Sri Lanka,Prabath Jayasuriya,c Mehidy Hasan Miraz b Nahid Rana,10,39,75,1,0,25.64
+SL_BAN_2025_TEST09,2,Sri Lanka,Dhananjaya de Silva (c),lbw b Taijul Islam,7,10,14,1,0,70.0
+SL_BAN_2025_TEST09,2,Sri Lanka,Kamindu Mendis,b Nayeem Hasan,33,41,61,5,0,80.48
+SL_BAN_2025_TEST09,2,Sri Lanka,Kusal Mendis †,run out (Ebadot Hossain/†Litton Das),84,87,127,8,2,96.55
+SL_BAN_2025_TEST09,2,Sri Lanka,Sonal Dinusha,b Nayeem Hasan,11,16,26,1,0,68.75
+SL_BAN_2025_TEST09,2,Sri Lanka,Tharindu Ratnayake,c Anamul Haque b Taijul Islam,10,20,32,0,1,50.0
+SL_BAN_2025_TEST09,2,Sri Lanka,Vishwa Fernando,not out,2,13,25,0,0,15.38
+SL_BAN_2025_TEST09,2,Sri Lanka,Asitha Fernando,c Shadman Islam b Taijul Islam,0,4,2,0,0,0.0
+SL_BAN_2025_TEST09,3,Bangladesh,Shadman Islam,c †Igalagamage b Jayasuriya,12,24,0,2,0,50.0
+SL_BAN_2025_TEST09,3,Bangladesh,Anamul Haque,c sub (P Rathnayake) b AM Fernando,19,19,0,2,1,100.0
+SL_BAN_2025_TEST09,3,Bangladesh,Mominul Haque,c PHKD Mendis b de Silva,15,33,0,2,0,45.45
+SL_BAN_2025_TEST09,3,Bangladesh,Najmul Hossain Shanto (c),lbw b de Silva,19,48,0,1,1,39.58
+SL_BAN_2025_TEST09,3,Bangladesh,Mushfiqur Rahim,b Jayasuriya,26,53,0,2,0,49.05
+SL_BAN_2025_TEST09,3,Bangladesh,Litton Das †,c †BKG Mendis b Jayasuriya,14,43,0,0,0,32.55
+SL_BAN_2025_TEST09,3,Bangladesh,Mehidy Hasan Miraz,lbw b Ratnayake,11,16,0,1,0,68.75
+SL_BAN_2025_TEST09,3,Bangladesh,Nayeem Hasan,st †BKG Mendis b Jayasuriya,5,8,0,0,0,62.5
+SL_BAN_2025_TEST09,3,Bangladesh,Taijul Islam,c & b Jayasuriya,6,15,0,0,0,40.0
+SL_BAN_2025_TEST09,3,Bangladesh,Ebadot Hossain,lbw b Ratnayake,6,7,0,1,0,85.71
+SL_BAN_2025_TEST09,3,Bangladesh,Nahid Rana,not out,0,0,0,0,0,0.0
+WI_AUS_2025_TEST15,1,Australia,Sam Konstas,lbw b S Joseph,3,14,19,0,0,21.42
+WI_AUS_2025_TEST15,1,Australia,Usman Khawaja,c †Hope b S Joseph,47,128,229,4,1,36.71
+WI_AUS_2025_TEST15,1,Australia,Cameron Green,c Greaves b S Joseph,3,21,28,0,0,14.28
+WI_AUS_2025_TEST15,1,Australia,Josh Inglis,c †Hope b Seales,5,15,27,0,0,33.33
+WI_AUS_2025_TEST15,1,Australia,Travis Head,c †Hope b Greaves,59,78,221,9,0,75.64
+WI_AUS_2025_TEST15,1,Australia,Beau Webster,b S Joseph,11,24,20,1,0,45.83
+WI_AUS_2025_TEST15,1,Australia,Alex Carey †,c Chase b Seales,8,15,25,1,0,53.33
+WI_AUS_2025_TEST15,1,Australia,Pat Cummins (c),c Brathwaite b Seales,28,18,30,3,1,155.55
+WI_AUS_2025_TEST15,1,Australia,Mitchell Starc,c Greaves b Seales,0,5,4,0,0,0.0
+WI_AUS_2025_TEST15,1,Australia,Nathan Lyon,not out,9,17,30,1,0,52.94
+WI_AUS_2025_TEST15,1,Australia,Josh Hazlewood,c †Hope b Seales,4,7,9,0,0,57.14
+WI_AUS_2025_TEST15,2,West Indies,Kraigg Brathwaite,c Webster b Starc,4,15,21,0,0,26.66
+WI_AUS_2025_TEST15,2,West Indies,John Campbell,c †Carey b Starc,7,22,32,1,0,31.81
+WI_AUS_2025_TEST15,2,West Indies,Keacy Carty,c †Carey b Cummins,20,40,58,2,0,50.0
+WI_AUS_2025_TEST15,2,West Indies,Brandon King,b Hazlewood,26,44,96,4,0,59.09
+WI_AUS_2025_TEST15,2,West Indies,Jomel Warrican,b Hazlewood,0,2,3,0,0,0.0
+WI_AUS_2025_TEST15,2,West Indies,Roston Chase (c),lbw b Cummins,44,108,195,1,1,40.74
+WI_AUS_2025_TEST15,2,West Indies,Shai Hope †,c †Carey b Webster,48,91,187,5,0,52.74
+WI_AUS_2025_TEST15,2,West Indies,Justin Greaves,c †Carey b Webster,4,18,27,0,0,22.22
+WI_AUS_2025_TEST15,2,West Indies,Alzarri Joseph,not out,23,20,43,2,1,115.0
+WI_AUS_2025_TEST15,2,West Indies,Shamar Joseph,b Starc,8,8,7,2,0,100.0
+WI_AUS_2025_TEST15,2,West Indies,Jayden Seales,c Webster b Lyon,2,13,21,0,0,15.38
+WI_AUS_2025_TEST15,3,Australia,Sam Konstas,b S Joseph,5,38,53,0,0,13.15
+WI_AUS_2025_TEST15,3,Australia,Usman Khawaja,lbw b AS Joseph,15,22,40,1,0,68.18
+WI_AUS_2025_TEST15,3,Australia,Cameron Green,c Chase b Greaves,15,47,91,2,0,31.91
+WI_AUS_2025_TEST15,3,Australia,Josh Inglis,b Seales,12,33,53,0,0,36.36
+WI_AUS_2025_TEST15,3,Australia,Travis Head,lbw b S Joseph,61,95,160,8,0,64.21
+WI_AUS_2025_TEST15,3,Australia,Beau Webster,c †Hope b S Joseph,63,120,233,8,0,52.5
+WI_AUS_2025_TEST15,3,Australia,Alex Carey †,c Greaves b Chase,65,75,176,7,2,86.66
+WI_AUS_2025_TEST15,3,Australia,Pat Cummins (c),c Brathwaite b AS Joseph,9,14,23,0,0,64.28
+WI_AUS_2025_TEST15,3,Australia,Mitchell Starc,b S Joseph,16,17,14,3,0,94.11
+WI_AUS_2025_TEST15,3,Australia,Nathan Lyon,not out,13,27,59,2,0,48.14
+WI_AUS_2025_TEST15,3,Australia,Josh Hazlewood,b S Joseph,12,12,17,2,0,100.0
+WI_AUS_2025_TEST15,4,West Indies,Kraigg Brathwaite,c Konstas b Starc,4,6,5,0,0,66.66
+WI_AUS_2025_TEST15,4,West Indies,John Campbell,c †Carey b Hazlewood,23,31,51,4,0,74.19
+WI_AUS_2025_TEST15,4,West Indies,Keacy Carty,b Hazlewood,20,36,74,1,0,55.55
+WI_AUS_2025_TEST15,4,West Indies,Brandon King,c Green b Hazlewood,0,1,1,0,0,0.0
+WI_AUS_2025_TEST15,4,West Indies,Roston Chase (c),c Konstas b Hazlewood,2,10,14,0,0,20.0
+WI_AUS_2025_TEST15,4,West Indies,Shai Hope †,b Cummins,2,21,35,0,0,9.52
+WI_AUS_2025_TEST15,4,West Indies,Justin Greaves,not out,38,53,95,8,0,71.69
+WI_AUS_2025_TEST15,4,West Indies,Alzarri Joseph,run out (sub [M Labuschagne]),0,8,12,0,0,0.0
+WI_AUS_2025_TEST15,4,West Indies,Jomel Warrican,c †Carey b Hazlewood,3,13,16,0,0,23.07
+WI_AUS_2025_TEST15,4,West Indies,Shamar Joseph,c Khawaja b Lyon,44,22,35,4,4,200.0
+WI_AUS_2025_TEST15,4,West Indies,Jayden Seales,c Konstas b Lyon,0,1,1,0,0,0.0
+WI_AUS_2025_TEST16,1,Australia,Sam Konstas,c †Hope b Phillip,25,37,55,4,0,67.56
+WI_AUS_2025_TEST16,1,Australia,Usman Khawaja,lbw b AS Joseph,16,29,50,2,0,55.17
+WI_AUS_2025_TEST16,1,Australia,Cameron Green,c Chase b Seales,26,37,67,4,0,70.27
+WI_AUS_2025_TEST16,1,Australia,Steven Smith,c Phillip b AS Joseph,3,6,8,0,0,50.0
+WI_AUS_2025_TEST16,1,Australia,Travis Head,c †Hope b S Joseph,29,43,127,3,0,67.44
+WI_AUS_2025_TEST16,1,Australia,Beau Webster,run out (Carty/†Hope),60,115,262,6,1,52.17
+WI_AUS_2025_TEST16,1,Australia,Alex Carey †,c Brathwaite b Greaves,63,81,140,10,1,77.77
+WI_AUS_2025_TEST16,1,Australia,Pat Cummins (c),b AS Joseph,17,20,24,3,0,85.0
+WI_AUS_2025_TEST16,1,Australia,Mitchell Starc,c †Hope b Seales,6,8,13,1,0,75.0
+WI_AUS_2025_TEST16,1,Australia,Nathan Lyon,c †Hope b AS Joseph,11,17,74,1,0,64.7
+WI_AUS_2025_TEST16,1,Australia,Josh Hazlewood,not out,10,11,12,1,0,90.9
+WI_AUS_2025_TEST16,2,West Indies,Kraigg Brathwaite,c & b Hazlewood,0,8,8,0,0,0.0
+WI_AUS_2025_TEST16,2,West Indies,John Campbell,c Starc b Webster,40,52,78,5,1,76.92
+WI_AUS_2025_TEST16,2,West Indies,Keacy Carty,c & b Cummins,6,12,34,0,0,50.0
+WI_AUS_2025_TEST16,2,West Indies,Brandon King,c †Carey b Lyon,75,108,213,8,3,69.44
+WI_AUS_2025_TEST16,2,West Indies,Roston Chase (c),lbw b Hazlewood,16,39,97,1,1,41.02
+WI_AUS_2025_TEST16,2,West Indies,Shai Hope †,b Cummins,21,51,73,2,0,41.17
+WI_AUS_2025_TEST16,2,West Indies,Justin Greaves,c †Carey b Lyon,1,6,16,0,0,16.66
+WI_AUS_2025_TEST16,2,West Indies,Alzarri Joseph,c Green b Lyon,27,49,86,1,2,55.1
+WI_AUS_2025_TEST16,2,West Indies,Shamar Joseph,b Starc,29,41,88,0,2,70.73
+WI_AUS_2025_TEST16,2,West Indies,Anderson Phillip,c & b Head,10,40,66,1,0,25.0
+WI_AUS_2025_TEST16,2,West Indies,Jayden Seales,not out,7,34,51,0,0,20.58
+WI_AUS_2025_TEST16,3,Australia,Sam Konstas,b Seales,0,4,3,0,0,0.0
+WI_AUS_2025_TEST16,3,Australia,Usman Khawaja,lbw b Seales,2,11,15,0,0,18.18
+WI_AUS_2025_TEST16,3,Australia,Cameron Green,b S Joseph,52,123,191,5,0,42.27
+WI_AUS_2025_TEST16,3,Australia,Nathan Lyon,c Campbell b AS Joseph,8,33,107,0,0,24.24
+WI_AUS_2025_TEST16,3,Australia,Steven Smith,lbw b Greaves,71,119,172,7,1,59.66
+WI_AUS_2025_TEST16,3,Australia,Travis Head,b S Joseph,39,60,105,4,0,65.0
+WI_AUS_2025_TEST16,3,Australia,Beau Webster,c Chase b Greaves,2,6,8,0,0,33.33
+WI_AUS_2025_TEST16,3,Australia,Alex Carey †,lbw b S Joseph,30,35,77,4,0,85.71
+WI_AUS_2025_TEST16,3,Australia,Pat Cummins (c),c †Hope b S Joseph,4,8,13,0,0,50.0
+WI_AUS_2025_TEST16,3,Australia,Mitchell Starc,not out,13,22,38,1,0,59.09
+WI_AUS_2025_TEST16,3,Australia,Josh Hazlewood,b AS Joseph,4,12,14,1,0,33.33
+WI_AUS_2025_TEST16,4,West Indies,Kraigg Brathwaite,c †Carey b Webster,7,26,51,0,0,26.92
+WI_AUS_2025_TEST16,4,West Indies,John Campbell,lbw b Hazlewood,0,2,7,0,0,0.0
+WI_AUS_2025_TEST16,4,West Indies,Keacy Carty,c †Carey b Starc,10,20,27,1,0,50.0
+WI_AUS_2025_TEST16,4,West Indies,Brandon King,b Cummins,14,19,29,3,0,73.68
+WI_AUS_2025_TEST16,4,West Indies,Roston Chase (c),lbw b Starc,34,41,113,1,2,82.92
+WI_AUS_2025_TEST16,4,West Indies,Shai Hope †,c & b Hazlewood,17,25,38,3,0,68.0
+WI_AUS_2025_TEST16,4,West Indies,Justin Greaves,lbw b Starc,2,22,28,0,0,9.09
+WI_AUS_2025_TEST16,4,West Indies,Alzarri Joseph,c Green b Lyon,13,4,11,0,2,325.0
+WI_AUS_2025_TEST16,4,West Indies,Shamar Joseph,c Webster b Lyon,24,23,30,0,3,104.34
+WI_AUS_2025_TEST16,4,West Indies,Anderson Phillip,not out,11,22,31,2,0,50.0
+WI_AUS_2025_TEST16,4,West Indies,Jayden Seales,c & b Lyon,8,3,6,0,1,266.66
+WI_AUS_2025_TEST17,1,Australia,Usman Khawaja,c †Hope b S Joseph,23,92,149,1,0,25.0
+WI_AUS_2025_TEST17,1,Australia,Sam Konstas,lbw b Greaves,17,53,80,2,0,32.07
+WI_AUS_2025_TEST17,1,Australia,Cameron Green,b Seales,46,108,143,5,0,42.59
+WI_AUS_2025_TEST17,1,Australia,Steven Smith,c King b S Joseph,48,66,146,8,0,72.72
+WI_AUS_2025_TEST17,1,Australia,Travis Head,c sub (A Phillip) b Greaves,20,53,77,2,0,37.73
+WI_AUS_2025_TEST17,1,Australia,Beau Webster,c †Hope b S Joseph,1,9,17,0,0,11.11
+WI_AUS_2025_TEST17,1,Australia,Alex Carey †,c †Hope b Greaves,21,20,30,3,1,105.0
+WI_AUS_2025_TEST17,1,Australia,Pat Cummins (c),c Anderson b Seales,24,17,27,0,3,141.17
+WI_AUS_2025_TEST17,1,Australia,Mitchell Starc,b Seales,0,4,6,0,0,0.0
+WI_AUS_2025_TEST17,1,Australia,Scott Boland,not out,5,5,15,1,0,100.0
+WI_AUS_2025_TEST17,1,Australia,Josh Hazlewood,c AS Joseph b S Joseph,4,2,4,1,0,200.0
+WI_AUS_2025_TEST17,2,West Indies,Brandon King,lbw b Hazlewood,14,42,77,2,0,33.33
+WI_AUS_2025_TEST17,2,West Indies,Kevlon Anderson,b Starc,3,14,20,0,0,21.42
+WI_AUS_2025_TEST17,2,West Indies,Roston Chase (c),c Khawaja b Cummins,18,71,119,1,0,25.35
+WI_AUS_2025_TEST17,2,West Indies,John Campbell,lbw b Boland,36,65,97,4,0,55.38
+WI_AUS_2025_TEST17,2,West Indies,Mikyle Louis,b Hazlewood,7,30,57,1,0,23.33
+WI_AUS_2025_TEST17,2,West Indies,Shai Hope †,b Boland,23,35,56,3,0,65.71
+WI_AUS_2025_TEST17,2,West Indies,Justin Greaves,run out (Konstas/Boland),18,31,53,2,0,58.06
+WI_AUS_2025_TEST17,2,West Indies,Alzarri Joseph,c Smith b Webster,2,4,4,0,0,50.0
+WI_AUS_2025_TEST17,2,West Indies,Shamar Joseph,b Boland,8,13,26,1,0,61.53
+WI_AUS_2025_TEST17,2,West Indies,Jomel Warrican,c †Carey b Cummins,0,5,6,0,0,0.0
+WI_AUS_2025_TEST17,2,West Indies,Jayden Seales,not out,4,7,11,0,0,57.14
+WI_AUS_2025_TEST17,3,Australia,Usman Khawaja,b S Joseph,14,21,27,2,0,66.66
+WI_AUS_2025_TEST17,3,Australia,Sam Konstas,c Chase b S Joseph,0,5,8,0,0,0.0
+WI_AUS_2025_TEST17,3,Australia,Cameron Green,b S Joseph,42,66,148,6,0,63.63
+WI_AUS_2025_TEST17,3,Australia,Steven Smith,b AS Joseph,5,13,15,1,0,38.46
+WI_AUS_2025_TEST17,3,Australia,Travis Head,c Anderson b Greaves,16,24,42,3,0,66.66
+WI_AUS_2025_TEST17,3,Australia,Beau Webster,b AS Joseph,13,18,20,2,0,72.22
+WI_AUS_2025_TEST17,3,Australia,Alex Carey †,c King b AS Joseph,0,3,8,0,0,0.0
+WI_AUS_2025_TEST17,3,Australia,Pat Cummins (c),c Anderson b AS Joseph,5,32,56,0,0,15.62
+WI_AUS_2025_TEST17,3,Australia,Mitchell Starc,not out,11,26,41,1,0,42.3
+WI_AUS_2025_TEST17,3,Australia,Scott Boland,b S Joseph,1,11,18,0,0,9.09
+WI_AUS_2025_TEST17,3,Australia,Josh Hazlewood,b AS Joseph,4,3,6,1,0,133.33
+WI_AUS_2025_TEST17,4,West Indies,John Campbell,c sub (†JP Inglis) b Starc,0,1,1,0,0,0.0
+WI_AUS_2025_TEST17,4,West Indies,Mikyle Louis,lbw b Starc,4,10,27,1,0,40.0
+WI_AUS_2025_TEST17,4,West Indies,Kevlon Anderson,lbw b Starc,0,4,4,0,0,0.0
+WI_AUS_2025_TEST17,4,West Indies,Brandon King,b Starc,0,1,1,0,0,0.0
+WI_AUS_2025_TEST17,4,West Indies,Roston Chase (c),c sub (†JP Inglis) b Hazlewood,0,11,27,0,0,0.0
+WI_AUS_2025_TEST17,4,West Indies,Shai Hope †,lbw b Starc,2,2,2,0,0,100.0
+WI_AUS_2025_TEST17,4,West Indies,Justin Greaves,c Webster b Boland,11,24,68,2,0,45.83
+WI_AUS_2025_TEST17,4,West Indies,Alzarri Joseph,not out,4,28,74,0,0,14.28
+WI_AUS_2025_TEST17,4,West Indies,Shamar Joseph,lbw b Boland,0,1,1,0,0,0.0
+WI_AUS_2025_TEST17,4,West Indies,Jomel Warrican,b Boland,0,1,1,0,0,0.0
+WI_AUS_2025_TEST17,4,West Indies,Jayden Seales,b Starc,0,4,5,0,0,0.0
+AUS_IND_2025_TEST01,1,India,Yashasvi Jaiswal,c Webster b Boland,10,26,38,1,0,38.46
+AUS_IND_2025_TEST01,1,India,KL Rahul,c Konstas b Starc,4,14,24,0,0,28.57
+AUS_IND_2025_TEST01,1,India,Shubman Gill,c Smith b Lyon,20,64,89,2,0,31.25
+AUS_IND_2025_TEST01,1,India,Virat Kohli,c Webster b Boland,17,69,101,0,0,24.63
+AUS_IND_2025_TEST01,1,India,Rishabh Pant †,c Cummins b Boland,40,98,149,3,1,40.81
+AUS_IND_2025_TEST01,1,India,Ravindra Jadeja,lbw b Starc,26,95,149,3,0,27.36
+AUS_IND_2025_TEST01,1,India,Nitish Kumar Reddy,c Smith b Boland,0,1,1,0,0,0.0
+AUS_IND_2025_TEST01,1,India,Washington Sundar,c †Carey b Cummins,14,30,49,3,0,46.66
+AUS_IND_2025_TEST01,1,India,Prasidh Krishna,c Konstas b Starc,3,10,37,0,0,30.0
+AUS_IND_2025_TEST01,1,India,Jasprit Bumrah (c),c Starc b Cummins,22,17,39,3,1,129.41
+AUS_IND_2025_TEST01,1,India,Mohammed Siraj,not out,3,16,23,0,0,18.75
+AUS_IND_2025_TEST01,2,Australia,Sam Konstas,c Jaiswal b Mohammed Siraj,23,38,57,3,0,60.52
+AUS_IND_2025_TEST01,2,Australia,Usman Khawaja,c Rahul b Bumrah,2,10,17,0,0,20.0
+AUS_IND_2025_TEST01,2,Australia,Marnus Labuschagne,c †Pant b Bumrah,2,8,16,0,0,25.0
+AUS_IND_2025_TEST01,2,Australia,Steven Smith,c Rahul b Prasidh Krishna,33,57,94,4,1,57.89
+AUS_IND_2025_TEST01,2,Australia,Travis Head,c Rahul b Mohammed Siraj,4,3,2,1,0,133.33
+AUS_IND_2025_TEST01,2,Australia,Beau Webster,c Jaiswal b Prasidh Krishna,57,105,158,5,0,54.28
+AUS_IND_2025_TEST01,2,Australia,Alex Carey †,b Prasidh Krishna,21,36,46,4,0,58.33
+AUS_IND_2025_TEST01,2,Australia,Pat Cummins (c),c Kohli b Nitish Kumar Reddy,10,20,29,1,0,50.0
+AUS_IND_2025_TEST01,2,Australia,Mitchell Starc,c Rahul b Nitish Kumar Reddy,1,4,6,0,0,25.0
+AUS_IND_2025_TEST01,2,Australia,Nathan Lyon,not out,7,17,23,0,0,41.17
+AUS_IND_2025_TEST01,2,Australia,Scott Boland,b Mohammed Siraj,9,9,16,2,0,100.0
+AUS_IND_2025_TEST01,3,India,Yashasvi Jaiswal,b Boland,22,35,48,4,0,62.85
+AUS_IND_2025_TEST01,3,India,KL Rahul,b Boland,13,20,36,2,0,65.0
+AUS_IND_2025_TEST01,3,India,Shubman Gill,c †Carey b Webster,13,15,39,2,0,86.66
+AUS_IND_2025_TEST01,3,India,Virat Kohli,c Smith b Boland,6,12,14,1,0,50.0
+AUS_IND_2025_TEST01,3,India,Rishabh Pant †,c †Carey b Cummins,61,33,47,6,4,184.84
+AUS_IND_2025_TEST01,3,India,Ravindra Jadeja,c †Carey b Cummins,13,45,90,2,0,28.88
+AUS_IND_2025_TEST01,3,India,Nitish Kumar Reddy,c Cummins b Boland,4,21,23,0,0,19.04
+AUS_IND_2025_TEST01,3,India,Washington Sundar,b Cummins,12,43,51,1,0,27.9
+AUS_IND_2025_TEST01,3,India,Mohammed Siraj,c Khawaja b Boland,4,11,26,0,0,36.36
+AUS_IND_2025_TEST01,3,India,Jasprit Bumrah (c),b Boland,0,3,8,0,0,0.0
+AUS_IND_2025_TEST01,3,India,Prasidh Krishna,not out,1,1,1,0,0,100.0
+AUS_IND_2025_TEST01,4,Australia,Sam Konstas,c Washington Sundar b Prasidh Krishna,22,17,20,3,0,129.41
+AUS_IND_2025_TEST01,4,Australia,Usman Khawaja,c †Pant b Mohammed Siraj,41,45,91,4,0,91.11
+AUS_IND_2025_TEST01,4,Australia,Marnus Labuschagne,c Jaiswal b Prasidh Krishna,6,20,20,1,0,30.0
+AUS_IND_2025_TEST01,4,Australia,Steven Smith,c Jaiswal b Prasidh Krishna,4,9,10,0,0,44.44
+AUS_IND_2025_TEST01,4,Australia,Travis Head,not out,34,38,83,4,0,89.47
+AUS_IND_2025_TEST01,4,Australia,Beau Webster,not out,39,34,44,6,0,114.7
+SA_PAK_2025_TEST02,1,South Africa,Aiden Markram,c †Mohammad Rizwan b Khurram Shahzad,17,40,72,3,0,42.5
+SA_PAK_2025_TEST02,1,South Africa,Ryan Rickelton,c Mohammad Abbas b Mir Hamza,259,343,607,29,3,75.51
+SA_PAK_2025_TEST02,1,South Africa,Wiaan Mulder,c †Mohammad Rizwan b Mohammad Abbas,5,18,26,1,0,27.77
+SA_PAK_2025_TEST02,1,South Africa,Tristan Stubbs,c †Mohammad Rizwan b Agha Salman,0,6,8,0,0,0.0
+SA_PAK_2025_TEST02,1,South Africa,Temba Bavuma (c),c †Mohammad Rizwan b Agha Salman,106,179,248,9,2,59.21
+SA_PAK_2025_TEST02,1,South Africa,David Bedingham,c †Mohammad Rizwan b Mohammad Abbas,5,19,30,0,0,26.31
+SA_PAK_2025_TEST02,1,South Africa,Kyle Verreynne †,c Aamer Jamal b Agha Salman,100,147,152,9,5,68.02
+SA_PAK_2025_TEST02,1,South Africa,Marco Jansen,c Babar Azam b Mir Hamza,62,54,72,8,3,114.81
+SA_PAK_2025_TEST02,1,South Africa,Keshav Maharaj,c †Mohammad Rizwan b Khurram Shahzad,40,35,43,4,2,114.28
+SA_PAK_2025_TEST02,1,South Africa,Kagiso Rabada,not out,6,10,27,0,0,60.0
+SA_PAK_2025_TEST02,1,South Africa,Kwena Maphaka,b Mohammad Abbas,0,2,2,0,0,0.0
+SA_PAK_2025_TEST02,2,Pakistan,Shan Masood (c),c Bedingham b Rabada,2,6,2,0,0,33.33
+SA_PAK_2025_TEST02,2,Pakistan,Babar Azam,c †Verreynne b Maphaka,58,127,164,7,0,45.66
+SA_PAK_2025_TEST02,2,Pakistan,Kamran Ghulam,b Jansen,12,17,21,2,0,70.58
+SA_PAK_2025_TEST02,2,Pakistan,Saud Shakeel,c Bedingham b Rabada,0,6,11,0,0,0.0
+SA_PAK_2025_TEST02,2,Pakistan,Mohammad Rizwan †,b Mulder,46,82,150,2,1,56.09
+SA_PAK_2025_TEST02,2,Pakistan,Salman Agha,st †Verreynne b Maharaj,19,22,42,3,0,86.36
+SA_PAK_2025_TEST02,2,Pakistan,Aamer Jamal,c Bedingham b Rabada,15,36,43,2,0,41.66
+SA_PAK_2025_TEST02,2,Pakistan,Khurram Shahzad,c Stubbs b Maphaka,14,29,43,2,0,48.27
+SA_PAK_2025_TEST02,2,Pakistan,Mir Hamza,c Bedingham b Maharaj,13,13,13,1,1,100.0
+SA_PAK_2025_TEST02,2,Pakistan,Mohammad Abbas,not out,0,1,2,0,0,0.0
+SA_PAK_2025_TEST02,3,Pakistan,Shan Masood (c),lbw b Maphaka,145,251,371,17,0,57.76
+SA_PAK_2025_TEST02,3,Pakistan,Babar Azam,c Bedingham b Jansen,81,124,206,10,0,65.32
+SA_PAK_2025_TEST02,3,Pakistan,Khurram Shahzad,c Maharaj b Jansen,18,47,51,3,0,38.29
+SA_PAK_2025_TEST02,3,Pakistan,Kamran Ghulam,b Rabada,28,42,35,4,0,66.66
+SA_PAK_2025_TEST02,3,Pakistan,Saud Shakeel,c Markram b Rabada,23,51,70,0,0,45.09
+SA_PAK_2025_TEST02,3,Pakistan,Mohammad Rizwan †,c Bavuma b Maharaj,41,75,115,2,0,54.66
+SA_PAK_2025_TEST02,3,Pakistan,Salman Agha,c Markram b Maharaj,48,95,139,5,0,50.52
+SA_PAK_2025_TEST02,3,Pakistan,Aamer Jamal,c Bedingham b Maharaj,34,43,55,7,0,79.06
+SA_PAK_2025_TEST02,3,Pakistan,Mir Hamza,c Maphaka b Rabada,16,20,30,0,1,80.0
+SA_PAK_2025_TEST02,3,Pakistan,Mohammad Abbas,not out,0,3,2,0,0,0.0
+SA_PAK_2025_TEST02,4,South Africa,David Bedingham,not out,44,30,22,4,2,146.66
+SA_PAK_2025_TEST02,4,South Africa,Aiden Markram,not out,14,13,22,1,0,107.69
+WTC_FINAL_2025_TEST07,1,Australia,Usman Khawaja,c Bedingham b Rabada,0,20,30,0,0,0.0
+WTC_FINAL_2025_TEST07,1,Australia,Marnus Labuschagne,c †Verreynne b Jansen,17,56,87,1,0,30.35
+WTC_FINAL_2025_TEST07,1,Australia,Cameron Green,c Markram b Rabada,4,3,2,1,0,133.33
+WTC_FINAL_2025_TEST07,1,Australia,Steven Smith,c Jansen b Markram,66,112,162,10,0,58.92
+WTC_FINAL_2025_TEST07,1,Australia,Travis Head,c †Verreynne b Jansen,11,13,27,1,0,84.61
+WTC_FINAL_2025_TEST07,1,Australia,Beau Webster,c Bedingham b Rabada,72,92,139,11,0,78.26
+WTC_FINAL_2025_TEST07,1,Australia,Alex Carey †,b Maharaj,23,31,42,4,0,74.19
+WTC_FINAL_2025_TEST07,1,Australia,Pat Cummins (c),b Rabada,1,6,5,0,0,16.66
+WTC_FINAL_2025_TEST07,1,Australia,Mitchell Starc,b Rabada,1,12,19,0,0,8.33
+WTC_FINAL_2025_TEST07,1,Australia,Nathan Lyon,b Jansen,0,4,5,0,0,0.0
+WTC_FINAL_2025_TEST07,1,Australia,Josh Hazlewood,not out,0,1,4,0,0,0.0
+WTC_FINAL_2025_TEST07,2,South Africa,Aiden Markram,b Starc,0,6,4,0,0,0.0
+WTC_FINAL_2025_TEST07,2,South Africa,Ryan Rickelton,c Khawaja b Starc,16,23,42,3,0,69.56
+WTC_FINAL_2025_TEST07,2,South Africa,Wiaan Mulder,b Cummins,6,44,68,0,0,13.63
+WTC_FINAL_2025_TEST07,2,South Africa,Temba Bavuma (c),c Labuschagne b Cummins,36,84,142,4,1,42.85
+WTC_FINAL_2025_TEST07,2,South Africa,Tristan Stubbs,b Hazlewood,2,13,20,0,0,15.38
+WTC_FINAL_2025_TEST07,2,South Africa,David Bedingham,c †Carey b Cummins,45,111,158,6,0,40.54
+WTC_FINAL_2025_TEST07,2,South Africa,Kyle Verreynne †,lbw b Cummins,13,39,50,0,0,33.33
+WTC_FINAL_2025_TEST07,2,South Africa,Marco Jansen,c & b Cummins,0,3,2,0,0,0.0
+WTC_FINAL_2025_TEST07,2,South Africa,Keshav Maharaj,run out (Head/†Carey),7,15,25,1,0,46.66
+WTC_FINAL_2025_TEST07,2,South Africa,Kagiso Rabada,c Webster b Cummins,1,6,14,0,0,16.66
+WTC_FINAL_2025_TEST07,2,South Africa,Lungi Ngidi,not out,0,1,3,0,0,0.0
+WTC_FINAL_2025_TEST07,3,Australia,Marnus Labuschagne,c †Verreynne b Jansen,22,64,88,2,0,34.37
+WTC_FINAL_2025_TEST07,3,Australia,Usman Khawaja,c †Verreynne b Rabada,6,23,49,0,0,26.08
+WTC_FINAL_2025_TEST07,3,Australia,Cameron Green,c Mulder b Rabada,0,2,2,0,0,0.0
+WTC_FINAL_2025_TEST07,3,Australia,Steven Smith,lbw b Ngidi,13,25,42,1,0,52.0
+WTC_FINAL_2025_TEST07,3,Australia,Travis Head,b Mulder,9,18,32,1,0,50.0
+WTC_FINAL_2025_TEST07,3,Australia,Beau Webster,lbw b Ngidi,9,11,20,1,0,81.81
+WTC_FINAL_2025_TEST07,3,Australia,Alex Carey †,lbw b Rabada,43,50,78,5,0,86.0
+WTC_FINAL_2025_TEST07,3,Australia,Pat Cummins (c),b Ngidi,6,5,7,1,0,120.0
+WTC_FINAL_2025_TEST07,3,Australia,Mitchell Starc,not out,58,136,190,5,0,42.64
+WTC_FINAL_2025_TEST07,3,Australia,Nathan Lyon,lbw b Rabada,2,13,20,0,0,15.38
+WTC_FINAL_2025_TEST07,3,Australia,Josh Hazlewood,c Maharaj b Markram,17,53,101,2,0,32.07
+WTC_FINAL_2025_TEST07,4,South Africa,Aiden Markram,c Head b Hazlewood,136,207,383,14,0,65.7
+WTC_FINAL_2025_TEST07,4,South Africa,Ryan Rickelton,c †Carey b Starc,6,8,11,1,0,75.0
+WTC_FINAL_2025_TEST07,4,South Africa,Wiaan Mulder,c Labuschagne b Starc,27,50,68,5,0,54.0
+WTC_FINAL_2025_TEST07,4,South Africa,Temba Bavuma (c),c †Carey b Cummins,66,134,195,5,0,49.25
+WTC_FINAL_2025_TEST07,4,South Africa,Tristan Stubbs,b Starc,8,43,53,0,0,18.6
+WTC_FINAL_2025_TEST07,4,South Africa,David Bedingham,not out,21,49,62,1,0,42.85
+WTC_FINAL_2025_TEST07,4,South Africa,Kyle Verreynne †,not out,4,13,13,0,0,30.76
